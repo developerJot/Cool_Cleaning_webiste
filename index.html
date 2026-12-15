@@ -1,0 +1,1815 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- SEO -->
+    <title>Cool Cleaning Services | Professional Cleaning &amp; Technical Services</title>
+    <meta name="description"
+        content="Cool Cleaning Services offers professional home, office and deep cleaning plus technical services. Cleaner spaces, healthier people. Get a free quote today.">
+    <meta name="keywords"
+        content="cleaning services, home cleaning, office cleaning, deep cleaning, technical services, free quote">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://www.yourdomain.com/">
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Cool Cleaning Services | Professional Cleaning &amp; Technical Services">
+    <meta property="og:description"
+        content="Cleaner spaces, healthier people. Professional cleaning and technical services. Get a free quote today.">
+    <meta property="og:image" content="https://www.yourdomain.com/images/hero-bg.jpg">
+    <meta property="og:url" content="https://www.yourdomain.com/">
+
+    <link rel="alternate" hreflang="en" href="https://www.yourdomain.com/">
+    <link rel="alternate" hreflang="ar" href="https://www.yourdomain.com/arabic.html">
+
+    <link rel="icon" href="images/favicon.png">
+
+    <!-- Bootstrap 5 + Font Awesome + Google Font -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Structured data for local SEO (edit the details) -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "CleaningService",
+        "name": "Cool Cleaning Services",
+        "url": "https://www.yourdomain.com/",
+        "logo": "https://www.yourdomain.com/images/logo.png",
+        "telephone": "+000000008006442",
+        "description": "Professional home, office and deep cleaning plus technical services."
+    }
+    </script>
+
+    <!-- ROOT: only 5 color variables -->
+    <style>
+        :root {
+            --color-primary: #5cf27a;
+            --color-dark: #06222b;
+            --color-dark-soft: #0b3a3f;
+            --color-light: #ffffff;
+            --color-muted: #c9d8d8;
+        }
+
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: var(--color-dark);
+            color: var(--color-light);
+            margin: 0;
+        }
+
+        a {
+            text-decoration: none;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- ===================================================== -->
+    <!-- HEADER SECTION                                        -->
+    <!-- ===================================================== -->
+
+    <style>
+        .site-header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: 1030;
+            padding: 12px 0;
+            background: transparent;
+            transition: background .3s ease, box-shadow .3s ease, padding .3s ease;
+        }
+
+        .site-header.is-scrolled {
+            padding: 6px 0;
+            background: linear-gradient(90deg, var(--color-dark) 0%, var(--color-dark-soft) 100%);
+            box-shadow: 0 6px 24px rgba(0, 0, 0, .35);
+        }
+
+        .site-header .navbar {
+            padding: 0;
+        }
+
+        .site-header .navbar-brand img {
+            height: 52px;
+            width: auto;
+        }
+
+        .site-header .nav-link {
+            color: var(--color-light);
+            font-weight: 600;
+            font-size: 15px;
+            padding: 10px 16px;
+        }
+
+        .site-header .nav-link:hover,
+        .site-header .nav-link.active,
+        .site-header .nav-link.show {
+            color: var(--color-primary);
+        }
+
+        .site-header .dropdown-toggle::after {
+            font-family: "Font Awesome 6 Free";
+            font-weight: 900;
+            content: "\f107";
+            border: 0;
+            vertical-align: middle;
+            margin-left: 6px;
+        }
+
+        .site-header .dropdown-menu {
+            background-color: var(--color-dark-soft);
+            border: 1px solid rgba(92, 242, 122, .25);
+            border-radius: 12px;
+            padding: 8px;
+            min-width: 240px;
+        }
+
+        .site-header .dropdown-item {
+            color: var(--color-light);
+            font-size: 14px;
+            font-weight: 500;
+            padding: 10px 14px;
+            border-radius: 8px;
+        }
+
+        .site-header .dropdown-item i {
+            color: var(--color-primary);
+            width: 22px;
+        }
+
+        .site-header .dropdown-item:hover,
+        .site-header .dropdown-item:focus {
+            background-color: var(--color-primary);
+            color: var(--color-dark);
+        }
+
+        .site-header .dropdown-item:hover i,
+        .site-header .dropdown-item:focus i {
+            color: var(--color-dark);
+        }
+
+        .header-phone {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            color: var(--color-light);
+            font-weight: 700;
+            font-size: 16px;
+            padding: 8px 18px;
+            border-radius: 50px;
+            background: rgba(255, 255, 255, .06);
+        }
+
+        .header-phone i {
+            color: var(--color-primary);
+        }
+
+        .header-phone:hover {
+            color: var(--color-primary);
+        }
+
+        .btn-quote {
+            background-color: var(--color-primary);
+            color: var(--color-dark);
+            font-weight: 700;
+            font-size: 15px;
+            padding: 12px 22px;
+            border-radius: 12px;
+            border: 0;
+            border: 1px solid var(--color-primary);
+            white-space: nowrap;
+        }
+
+        .btn-quote:hover {
+            background-color: var(--color-light);
+            color: var(--color-dark);
+            border: 1px solid var(--color-primary);
+        }
+
+        .site-header .navbar-toggler {
+            border: 1px solid var(--color-primary);
+            color: var(--color-primary);
+            padding: 8px 12px;
+            font-size: 20px;
+        }
+
+        .site-header .navbar-toggler:focus {
+            box-shadow: 0 0 0 3px rgba(92, 242, 122, .35);
+        }
+
+        .lang-toggle {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            color: var(--color-light);
+            font-weight: 600;
+            font-size: 14px;
+            padding: 9px 14px;
+            border: 1px solid rgba(255, 255, 255, .25);
+            border-radius: 50px;
+            background: rgba(255, 255, 255, .06);
+        }
+
+        .lang-toggle i.fa-globe {
+            color: var(--color-primary);
+        }
+
+        .lang-toggle:hover,
+        .lang-toggle.show {
+            color: var(--color-primary);
+            border-color: var(--color-primary);
+        }
+
+        .site-header .lang-dropdown .dropdown-menu {
+            min-width: 150px;
+        }
+
+        .site-header .lang-dropdown .dropdown-item.is-current {
+            color: var(--color-primary);
+        }
+
+        .site-header .lang-dropdown .dropdown-item.is-current:hover {
+            color: var(--color-dark);
+        }
+
+        /* Laptop: open dropdown on hover */
+        /* Laptop: open dropdown on hover */
+        @media (min-width: 992px) {
+            .site-header .dropdown:hover>.dropdown-menu {
+                display: block;
+                margin-top: 0;
+            }
+
+            /* language menu: always centered under the pill (hover and click) */
+            .site-header .lang-dropdown .dropdown-menu {
+                position: absolute;
+                top: 100%;
+                left: 50%;
+                right: auto;
+                margin-top: 0;
+                transform: translateX(-50%);
+            }
+        }
+
+        /* Mobile: stacked menu */
+        @media (max-width: 991.98px) {
+            .site-header .navbar-collapse {
+                background-color: var(--color-dark-soft);
+                margin-top: 12px;
+                padding: 12px 16px 20px;
+                border-radius: 14px;
+            }
+
+            .site-header .nav-link {
+                padding: 12px 4px;
+                border-bottom: 1px solid rgba(255, 255, 255, .08);
+            }
+
+            .site-header .dropdown-menu {
+                background-color: transparent;
+                border: 0;
+                padding: 0 0 0 12px;
+            }
+
+            .header-actions {
+                margin-top: 16px;
+            }
+
+            .header-actions .btn-quote {
+                display: block;
+                text-align: center;
+                margin-top: 12px;
+            }
+
+            .lang-dropdown {
+                margin-bottom: 12px;
+            }
+
+            .site-header .lang-dropdown .lang-toggle {
+                width: 100%;
+                justify-content: space-between;
+                padding: 12px 16px;
+                border-radius: 12px;
+            }
+
+            .site-header .lang-dropdown .lang-toggle.show::after {
+                transform: rotate(180deg);
+            }
+
+            .site-header .lang-dropdown .dropdown-menu {
+                position: static;
+                width: 100%;
+                min-width: 0;
+                margin-top: 8px;
+                padding: 6px;
+                background-color: var(--color-dark);
+                border: 1px solid rgba(92, 242, 122, .25);
+                border-radius: 12px;
+            }
+
+            .site-header .lang-dropdown .dropdown-item {
+                padding: 12px 14px;
+                font-size: 15px;
+            }
+        }
+    </style>
+
+    <header class="site-header">
+        <div class="container">
+            <nav class="navbar navbar-expand-lg" aria-label="Main navigation">
+
+                <a class="navbar-brand" href="index.html" aria-label="Cool Cleaning Services - Home">
+                    <img src="./assets/logo.jpg" alt="Cool Cleaning Services logo" width="180" height="52">
+                </a>
+
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainMenu"
+                    aria-controls="mainMenu" aria-expanded="false" aria-label="Toggle navigation">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+
+                <div class="collapse navbar-collapse" id="mainMenu">
+                    <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+                        <li class="nav-item">
+                            <a class="nav-link active" href="index.html">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="about.html">About Us</a>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="services.html" id="servicesMenu" role="button"
+                                data-bs-toggle="dropdown" aria-expanded="false">Services</a>
+                            <ul class="dropdown-menu" aria-labelledby="servicesMenu">
+                                <li><a class="dropdown-item" href="home-cleaning.html"><i class="fa-solid fa-house"></i>
+                                        Home Cleaning</a></li>
+                                <li><a class="dropdown-item" href="office-cleaning.html"><i
+                                            class="fa-solid fa-building"></i> Office Cleaning</a></li>
+                                <li><a class="dropdown-item" href="deep-cleaning.html"><i class="fa-solid fa-broom"></i>
+                                        Deep Cleaning</a></li>
+                                <li><a class="dropdown-item" href="carpet-sofa-cleaning.html"><i
+                                            class="fa-solid fa-couch"></i> Carpet &amp; Sofa Cleaning</a></li>
+                                <li><a class="dropdown-item" href="technical-services.html"><i
+                                            class="fa-solid fa-screwdriver-wrench"></i> Technical Services</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="blog.html">Blog</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="contact.html">Contact</a>
+                        </li>
+                    </ul>
+
+                    <div class="header-actions d-lg-flex align-items-lg-center gap-3">
+                        <div class="dropdown lang-dropdown">
+                            <a class="lang-toggle dropdown-toggle" href="./index.html" id="langMenu" role="button"
+                                data-bs-toggle="dropdown" data-bs-display="static" aria-expanded="false"
+                                aria-label="Choose language">
+                                <span><i class="fa-solid fa-globe"></i> EN</span>
+                            </a>
+                            <ul class="dropdown-menu dropdown-menu-lg-end" aria-labelledby="langMenu">
+                                <li><a class="dropdown-item is-current" href="./index.html" hreflang="en"
+                                        lang="en">English</a></li>
+                                <li><a class="dropdown-item" href="./arabicIndex.html" hreflang="ar"
+                                        lang="ar">العربية</a></li>
+                            </ul>
+                        </div>
+                        <a href="tel:+000000008006442" class="header-phone" aria-label="Call us">
+                            <i class="fa-solid fa-phone-volume"></i> 800 6442
+                        </a>
+                        <a href="contact.html" class="btn btn-quote">Get a Free Quote <i
+                                class="fa-solid fa-arrow-right ms-1"></i></a>
+                    </div>
+                </div>
+
+            </nav>
+        </div>
+    </header>
+
+
+
+
+    <!-- ===================================================== -->
+    <!-- HERO SECTION                                          -->
+    <!-- ===================================================== -->
+
+    <style>
+        .hero {
+            position: relative;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            padding: 140px 0 80px;
+            background:
+                linear-gradient(90deg, var(--color-dark) 0%, rgba(6, 34, 43, .85) 40%, rgba(6, 34, 43, .1) 100%),
+                url('./assets/img/home/banner-home.png') center right / cover no-repeat;
+        }
+
+        .hero-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 13px;
+            font-weight: 600;
+            color: var(--color-primary);
+            padding: 6px 14px;
+            border: 1px solid var(--color-primary);
+            border-radius: 50px;
+            background: rgba(92, 242, 122, .08);
+            margin-bottom: 22px;
+        }
+
+        .hero h1 {
+            font-size: clamp(2.2rem, 5vw, 3.8rem);
+            font-weight: 800;
+            line-height: 1.12;
+            margin-bottom: 20px;
+        }
+
+        .hero h1 span {
+            color: var(--color-primary);
+        }
+
+        .hero p {
+            font-size: clamp(1rem, 2vw, 1.25rem);
+            color: var(--color-light);
+            max-width: 460px;
+            margin-bottom: 32px;
+        }
+
+        .hero .btn-quote {
+            padding: 16px 30px;
+            font-size: 16px;
+        }
+
+        .btn-watch {
+            display: inline-flex;
+            align-items: center;
+            gap: 12px;
+            color: var(--color-light);
+            font-weight: 600;
+        }
+
+        .btn-watch .play-icon {
+            width: 46px;
+            height: 46px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            border: 2px solid var(--color-primary);
+            border-radius: 50%;
+            color: var(--color-primary);
+            transition: background-color .3s ease, color .3s ease;
+        }
+
+        .btn-watch:hover {
+            color: var(--color-primary);
+        }
+
+        .btn-watch:hover .play-icon {
+            background-color: var(--color-primary);
+            color: var(--color-dark);
+        }
+
+        @media (max-width: 767.98px) {
+            .hero {
+                min-height: auto;
+                padding: 120px 0 60px;
+                background:
+                    linear-gradient(180deg, rgba(6, 34, 43, .92) 0%, rgba(6, 34, 43, .8) 100%),
+                    url('./assets/img/home/banner-home.png') center / cover no-repeat;
+            }
+
+            .hero-buttons {
+                flex-direction: column;
+                align-items: flex-start !important;
+            }
+        }
+    </style>
+
+    <section class="hero" aria-labelledby="hero-title">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-7 col-xl-6">
+
+                    <span class="hero-badge"><i class="fa-solid fa-leaf"></i> Professional &amp; Reliable</span>
+
+                    <h1 id="hero-title">Professional <span>Cleaning &amp; Technical</span> Services</h1>
+
+                    <p>Cleaner Spaces, Healthier People. Improve Your Environment Today.</p>
+
+                    <div class="hero-buttons d-flex align-items-center gap-4">
+                        <a href="contact.html" class="btn btn-quote">Get a Free Quote <i
+                                class="fa-solid fa-arrow-right ms-1"></i></a>
+                        <a href="#" class="btn-watch" aria-label="Watch our video">
+                            <span class="play-icon"><i class="fa-solid fa-play"></i></span> Watch Video
+                        </a>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <!-- about section -->
+    <style>
+        .about {
+            background-color: var(--color-light);
+            color: var(--color-dark);
+            padding: 90px 0;
+        }
+
+        .about-image {
+            position: relative;
+        }
+
+        .about-image img {
+            width: 100%;
+            height: 100%;
+            min-height: 340px;
+            object-fit: cover;
+            border-radius: 22px;
+            display: block;
+        }
+
+        .about-guarantee {
+            position: absolute;
+            left: 16px;
+            bottom: 16px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            padding: 12px 18px;
+            border-radius: 14px;
+            background-color: var(--color-dark-soft);
+            color: var(--color-light);
+            font-size: 13px;
+            font-weight: 600;
+            line-height: 1.25;
+        }
+
+        .about-guarantee i {
+            font-size: 30px;
+            color: var(--color-primary);
+        }
+
+        .about-guarantee strong {
+            display: block;
+            font-size: 18px;
+            font-weight: 800;
+        }
+
+        .about-badge {
+            display: inline-block;
+            font-size: 13px;
+            font-weight: 700;
+            color: var(--color-dark);
+            padding: 6px 16px;
+            border-radius: 50px;
+            background-color: rgba(92, 242, 122, .35);
+            margin-bottom: 16px;
+        }
+
+        .about h2 {
+            font-size: clamp(1.8rem, 3.5vw, 2.5rem);
+            font-weight: 800;
+            line-height: 1.2;
+            margin-bottom: 18px;
+        }
+
+        .about-text p {
+            color: var(--color-dark-soft);
+            font-size: 15px;
+            line-height: 1.7;
+            margin-bottom: 20px;
+        }
+
+        .about-list {
+            list-style: none;
+            padding: 0;
+            margin: 0 0 28px;
+        }
+
+        .about-list li {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            font-size: 15px;
+            font-weight: 500;
+            margin-bottom: 12px;
+        }
+
+        .about-list li i {
+            width: 22px;
+            height: 22px;
+            flex-shrink: 0;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+            background-color: var(--color-primary);
+            color: var(--color-dark);
+            font-size: 11px;
+        }
+
+        .about-stats {
+            padding: 12px 24px;
+            border-radius: 22px;
+            background: linear-gradient(180deg, rgba(92, 242, 122, .22) 0%, rgba(92, 242, 122, .06) 100%);
+        }
+
+        .about-stat {
+            display: flex;
+            align-items: center;
+            gap: 18px;
+            padding: 22px 0;
+            border-bottom: 1px solid rgba(11, 58, 63, .12);
+        }
+
+        .about-stat:last-child {
+            border-bottom: 0;
+        }
+
+        .about-stat i {
+            font-size: 34px;
+            color: var(--color-dark-soft);
+            width: 44px;
+            text-align: center;
+        }
+
+        .about-stat h3 {
+            font-size: 20px;
+            font-weight: 800;
+            margin: 0;
+            line-height: 1.1;
+        }
+
+        .about-stat h3 small {
+            font-size: 16px;
+            font-weight: 700;
+        }
+
+        .about-stat span {
+            font-size: 18px;
+            color: var(--color-dark-soft);
+        }
+
+        @media (max-width: 991.98px) {
+            .about {
+                padding: 60px 0;
+            }
+
+            .about-image img {
+                min-height: 260px;
+            }
+        }
+    </style>
+
+    <section class="about" aria-labelledby="about-title">
+        <div class="container">
+            <div class="row align-items-center g-4 g-xl-5">
+
+                <div class="col-lg-4">
+                    <div class="about-image">
+                        <img src="./assets/img/home/about-office.png"
+                            alt="Clean modern office cleaned by Cool Cleaning Services" loading="lazy">
+                        <div class="about-guarantee">
+                            <i class="fa-solid fa-shield-halved"></i>
+                            <div>
+                                <strong>100%</strong>
+                                Satisfaction<br>Guarantee
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-5 about-text">
+                    <span class="about-badge">About Us</span>
+                    <h2 id="about-title">Your Trusted Cleaning &amp; Maintenance Partner</h2>
+                    <p>At COOL Cleaning Services, we are committed to delivering high-quality cleaning and technical
+                        maintenance services for homes, offices and commercial spaces.</p>
+
+                    <ul class="about-list">
+                        <li><i class="fa-solid fa-check"></i> Experienced &amp; Professional Team</li>
+                        <li><i class="fa-solid fa-check"></i> Eco-Friendly Cleaning Products</li>
+                        <li><i class="fa-solid fa-check"></i> Flexible Scheduling</li>
+                        <li><i class="fa-solid fa-check"></i> Affordable &amp; Reliable Services</li>
+                    </ul>
+
+                    <a href="about.html" class="btn btn-quote">Learn More <i
+                            class="fa-solid fa-arrow-right ms-1"></i></a>
+                </div>
+
+                <div class="col-lg-3">
+                    <div class="about-stats">
+                        <div class="about-stat">
+                            <i class="fa-solid fa-users"></i>
+                            <div>
+                                <h3><span class="count" data-count="10">10</span>K+</h3>
+                                <span>Happy Clients</span>
+                            </div>
+                        </div>
+                        <div class="about-stat">
+                            <i class="fa-solid fa-star"></i>
+                            <div>
+                                <h3><span class="count" data-count="4.8" data-decimals="1">4.8</span><small>/5</small>
+                                </h3>
+                                <span>Customer Rating</span>
+                            </div>
+                        </div>
+                        <div class="about-stat">
+                            <i class="fa-regular fa-clock"></i>
+                            <div>
+                                <h3><span class="count" data-count="24">24</span><small>/7</small></h3>
+                                <span>Support</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+
+
+
+
+
+
+    <!-- services section -->
+    <style>
+        .services {
+            background-color: var(--color-light);
+            color: var(--color-dark);
+            padding: 80px 0;
+            border-top: 1px solid rgba(11, 58, 63, .1);
+        }
+
+        .services-head {
+            text-align: center;
+            max-width: 760px;
+            margin: 0 auto 44px;
+        }
+
+        .services-badge {
+            display: inline-block;
+            font-size: 13px;
+            font-weight: 700;
+            color: var(--color-dark);
+            padding: 6px 18px;
+            border-radius: 50px;
+            background-color: rgba(92, 242, 122, .4);
+            margin-bottom: 16px;
+        }
+
+        .services h2 {
+            font-size: clamp(1.8rem, 3.5vw, 2.5rem);
+            font-weight: 800;
+            line-height: 1.2;
+            color: var(--color-dark);
+            margin-bottom: 14px;
+        }
+
+        .services h2 span {
+            color: var(--color-dark-soft);
+        }
+
+        .services-head p {
+            color: var(--color-dark-soft);
+            font-size: 16px;
+            line-height: 1.7;
+            margin: 0;
+        }
+
+        .service-card {
+            position: relative;
+            display: block;
+            height: 100%;
+            min-height: 260px;
+            border-radius: 18px;
+            overflow: hidden;
+            background-color: var(--color-muted);
+            color: var(--color-dark);
+        }
+
+        .service-card img {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform .5s ease;
+        }
+
+        .service-card:hover img {
+            transform: scale(1.06);
+        }
+
+        .service-label {
+            position: absolute;
+            left: 8px;
+            right: 8px;
+            bottom: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 8px;
+            padding: 12px 12px 12px 14px;
+            border-radius: 14px;
+            background-color: var(--color-light);
+            box-shadow: 0 4px 14px rgba(6, 34, 43, .18);
+        }
+
+        .service-label h3 {
+            font-size: 15px;
+            font-weight: 800;
+            line-height: 1.3;
+            color: var(--color-dark);
+            margin: 0;
+        }
+
+        .service-arrow {
+            width: 34px;
+            height: 34px;
+            flex-shrink: 0;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+            background-color: var(--color-primary);
+            color: var(--color-dark);
+            font-size: 13px;
+            transition: background-color .3s ease, color .3s ease;
+        }
+
+        .service-card:hover .service-arrow {
+            background-color: var(--color-dark);
+            color: var(--color-primary);
+        }
+
+        @media (max-width: 991.98px) {
+            .services {
+                padding: 60px 0;
+            }
+
+            .service-card {
+                min-height: 230px;
+            }
+        }
+    </style>
+
+    <section class="services" aria-labelledby="services-title">
+        <div class="container">
+
+            <div class="services-head">
+                <span class="services-badge">Our Services</span>
+                <h2 id="services-title">Our Cleaning &amp; Maintenance <span>Services</span></h2>
+                <p>We offer a wide range of cleaning and maintenance solutions to keep your space spotless and
+                    well-maintained.</p>
+            </div>
+
+            <div class="row g-3">
+
+                <div class="col-6 col-md-4 col-xl-2">
+                    <a href="office-cleaning.html" class="service-card" aria-label="Office Cleaning">
+                        <img src="https://picsum.photos/seed/office-cleaning/500/600" alt="Office cleaning service"
+                            loading="lazy">
+                        <div class="service-label">
+                            <h3>Office<br>Cleaning</h3>
+                            <span class="service-arrow"><i class="fa-solid fa-arrow-right"></i></span>
+                        </div>
+                    </a>
+                </div>
+
+                <div class="col-6 col-md-4 col-xl-2">
+                    <a href="carpet-sofa-cleaning.html" class="service-card" aria-label="Carpet and Mattress Cleaning">
+                        <img src="https://picsum.photos/seed/carpet-cleaning/500/600"
+                            alt="Carpet and mattress cleaning service" loading="lazy">
+                        <div class="service-label">
+                            <h3>Carpet &amp; Mattress Cleaning</h3>
+                            <span class="service-arrow"><i class="fa-solid fa-arrow-right"></i></span>
+                        </div>
+                    </a>
+                </div>
+
+                <div class="col-6 col-md-4 col-xl-2">
+                    <a href="kitchen-cleaning.html" class="service-card" aria-label="Kitchen Cleaning">
+                        <img src="https://picsum.photos/seed/kitchen-cleaning/500/600" alt="Kitchen cleaning service"
+                            loading="lazy">
+                        <div class="service-label">
+                            <h3>Kitchen<br>Cleaning</h3>
+                            <span class="service-arrow"><i class="fa-solid fa-arrow-right"></i></span>
+                        </div>
+                    </a>
+                </div>
+
+                <div class="col-6 col-md-4 col-xl-2">
+                    <a href="move-in-out-cleaning.html" class="service-card" aria-label="Move-In and Move-Out Cleaning">
+                        <img src="https://picsum.photos/seed/move-in-cleaning/500/600"
+                            alt="Move-in and move-out cleaning service" loading="lazy">
+                        <div class="service-label">
+                            <h3>Move-In / Move-Out Cleaning</h3>
+                            <span class="service-arrow"><i class="fa-solid fa-arrow-right"></i></span>
+                        </div>
+                    </a>
+                </div>
+
+                <div class="col-6 col-md-4 col-xl-2">
+                    <a href="commercial-cleaning.html" class="service-card" aria-label="Commercial Cleaning">
+                        <img src="https://picsum.photos/seed/commercial-cleaning/500/600"
+                            alt="Commercial cleaning service" loading="lazy">
+                        <div class="service-label">
+                            <h3>Commercial<br>Cleaning</h3>
+                            <span class="service-arrow"><i class="fa-solid fa-arrow-right"></i></span>
+                        </div>
+                    </a>
+                </div>
+
+                <div class="col-6 col-md-4 col-xl-2">
+                    <a href="technical-services.html" class="service-card" aria-label="Technical Maintenance">
+                        <img src="https://picsum.photos/seed/technical-maintenance/500/600"
+                            alt="Technical maintenance service" loading="lazy">
+                        <div class="service-label">
+                            <h3>Technical Maintenance</h3>
+                            <span class="service-arrow"><i class="fa-solid fa-arrow-right"></i></span>
+                        </div>
+                    </a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- No script tag needed for this section -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <style>
+        .why {
+            background-color: var(--color-light);
+            color: var(--color-dark);
+            padding: 80px 0;
+            border-top: 1px solid rgba(11, 58, 63, .1);
+        }
+
+        .why-badge {
+            display: inline-block;
+            font-size: 13px;
+            font-weight: 700;
+            color: var(--color-dark);
+            padding: 6px 18px;
+            border-radius: 50px;
+            background-color: rgba(92, 242, 122, .4);
+            margin-bottom: 16px;
+        }
+
+        .why h2 {
+            font-size: clamp(1.8rem, 3.5vw, 2.5rem);
+            font-weight: 800;
+            line-height: 1.2;
+            color: var(--color-dark);
+            margin-bottom: 16px;
+        }
+
+        .why h2 span {
+            color: var(--color-dark-soft);
+        }
+
+        .why-text p {
+            color: var(--color-dark-soft);
+            font-size: 16px;
+            line-height: 1.7;
+            margin-bottom: 26px;
+        }
+
+        .why-card {
+            height: 100%;
+            padding: 28px 16px 24px;
+            text-align: center;
+            border-radius: 20px;
+            border: 1px solid rgba(11, 58, 63, .1);
+            background: linear-gradient(180deg, rgba(92, 242, 122, .22) 0%, rgba(92, 242, 122, .05) 100%);
+            transition: transform .3s ease, box-shadow .3s ease;
+        }
+
+        .why-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 12px 28px rgba(6, 34, 43, .12);
+        }
+
+        .why-icon {
+            width: 56px;
+            height: 56px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+            background-color: var(--color-dark-soft);
+            color: var(--color-primary);
+            font-size: 22px;
+            margin-bottom: 16px;
+        }
+
+        .why-card h3 {
+            font-size: 16px;
+            font-weight: 800;
+            line-height: 1.3;
+            color: var(--color-dark);
+            margin-bottom: 8px;
+        }
+
+        .why-card p {
+            font-size: 14px;
+            line-height: 1.5;
+            color: var(--color-dark-soft);
+            margin: 0;
+        }
+
+        @media (max-width: 991.98px) {
+            .why {
+                padding: 60px 0;
+            }
+        }
+    </style>
+
+    <section class="why" aria-labelledby="why-title">
+        <div class="container">
+            <div class="row align-items-center g-4 g-xl-5">
+
+                <div class="col-xl-4 why-text">
+                    <span class="why-badge">Why Choose Us</span>
+                    <h2 id="why-title">Because We Care About <span>Clean Spaces</span></h2>
+                    <p>We combine expertise, modern equipment and eco-friendly solutions to deliver the best cleaning
+                        and
+                        maintenance services in your area.</p>
+                    <a href="contact.html" class="btn btn-quote">Get a Free Quote <i
+                            class="fa-solid fa-arrow-right ms-1"></i></a>
+                </div>
+
+                <div class="col-xl-8">
+                    <div class="row row-cols-2 row-cols-md-3 row-cols-xl-5 g-3">
+
+                        <div class="col">
+                            <div class="why-card">
+                                <span class="why-icon"><i class="fa-solid fa-leaf"></i></span>
+                                <h3>Eco-Friendly Products</h3>
+                                <p>Safe for you &amp; the environment.</p>
+                            </div>
+                        </div>
+
+                        <div class="col">
+                            <div class="why-card">
+                                <span class="why-icon"><i class="fa-solid fa-shield-halved"></i></span>
+                                <h3>Trained Professionals</h3>
+                                <p>Skilled &amp; certified team.</p>
+                            </div>
+                        </div>
+
+                        <div class="col">
+                            <div class="why-card">
+                                <span class="why-icon"><i class="fa-regular fa-clock"></i></span>
+                                <h3>On-Time Service</h3>
+                                <p>Always on schedule.</p>
+                            </div>
+                        </div>
+
+                        <div class="col">
+                            <div class="why-card">
+                                <span class="why-icon"><i class="fa-regular fa-thumbs-up"></i></span>
+                                <h3>Affordable Pricing</h3>
+                                <p>Quality service at the best price.</p>
+                            </div>
+                        </div>
+
+                        <div class="col">
+                            <div class="why-card">
+                                <span class="why-icon"><i class="fa-solid fa-headset"></i></span>
+                                <h3>24/7 Support</h3>
+                                <p>We're always here to help.</p>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- No script tag needed for this section -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <style>
+        .faq {
+            background-color: var(--color-light);
+            color: var(--color-dark);
+            padding: 80px 0;
+            border-top: 1px solid rgba(11, 58, 63, .1);
+        }
+
+        .faq-badge {
+            display: inline-block;
+            font-size: 13px;
+            font-weight: 700;
+            color: var(--color-dark);
+            padding: 6px 18px;
+            border-radius: 50px;
+            background-color: rgba(92, 242, 122, .4);
+            margin-bottom: 16px;
+        }
+
+        .faq h2 {
+            font-size: clamp(1.8rem, 3.5vw, 2.5rem);
+            font-weight: 800;
+            line-height: 1.2;
+            color: var(--color-dark);
+            margin-bottom: 14px;
+        }
+
+        .faq h2 span {
+            color: var(--color-dark-soft);
+        }
+
+        .faq-intro {
+            color: var(--color-dark-soft);
+            font-size: 16px;
+            line-height: 1.7;
+            margin-bottom: 28px;
+        }
+
+        .faq .accordion-item {
+            border: 1px solid rgba(11, 58, 63, .12);
+            border-radius: 14px;
+            margin-bottom: 12px;
+            overflow: hidden;
+            background-color: var(--color-light);
+        }
+
+        .faq .accordion-button {
+            font-size: 16px;
+            font-weight: 700;
+            color: var(--color-dark);
+            background-color: var(--color-light);
+            padding: 18px 20px;
+            box-shadow: none;
+        }
+
+        .faq .accordion-button:not(.collapsed) {
+            color: var(--color-dark);
+            background-color: rgba(92, 242, 122, .22);
+        }
+
+        .faq .accordion-button:focus {
+            box-shadow: 0 0 0 3px rgba(92, 242, 122, .45);
+        }
+
+        .faq .accordion-body {
+            font-size: 15px;
+            line-height: 1.7;
+            color: var(--color-dark-soft);
+            padding: 4px 20px 20px;
+            background-color: rgba(92, 242, 122, .22);
+        }
+
+        .faq-image img {
+            width: 100%;
+            height: 100%;
+            min-height: 420px;
+            object-fit: cover;
+            border-radius: 22px;
+            display: block;
+        }
+
+        @media (max-width: 991.98px) {
+            .faq {
+                padding: 60px 0;
+            }
+
+            .faq-image img {
+                min-height: 280px;
+            }
+        }
+    </style>
+
+    <section class="faq" aria-labelledby="faq-title">
+        <div class="container">
+            <div class="row align-items-center g-4 g-xl-5">
+
+                <div class="col-lg-6">
+                    <span class="faq-badge">FAQ</span>
+                    <h2 id="faq-title">Frequently Asked <span>Questions</span></h2>
+                    <p class="faq-intro">Find quick answers to the most common questions about our cleaning and
+                        maintenance
+                        services.</p>
+
+                    <div class="accordion" id="faqAccordion">
+
+                        <div class="accordion-item">
+                            <h3 class="accordion-header">
+                                <button class="accordion-button" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#faq1" aria-expanded="true" aria-controls="faq1">
+                                    What cleaning services do you offer?
+                                </button>
+                            </h3>
+                            <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    We offer home, office, kitchen, carpet and mattress, move-in / move-out and
+                                    commercial
+                                    cleaning, along with technical maintenance services.
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="accordion-item">
+                            <h3 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#faq2" aria-expanded="false" aria-controls="faq2">
+                                    How do I get a free quote?
+                                </button>
+                            </h3>
+                            <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    Click the Get a Free Quote button or call us. Tell us about your space and the
+                                    service
+                                    you need, and we will send you a clear price with no obligation.
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="accordion-item">
+                            <h3 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#faq3" aria-expanded="false" aria-controls="faq3">
+                                    Are your cleaning products safe?
+                                </button>
+                            </h3>
+                            <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    Yes. We use eco-friendly products that are safe for your family, your pets and the
+                                    environment.
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="accordion-item">
+                            <h3 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#faq4" aria-expanded="false" aria-controls="faq4">
+                                    Can I choose my own cleaning schedule?
+                                </button>
+                            </h3>
+                            <div id="faq4" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    Absolutely. You can book a one-time visit or a regular weekly or monthly service at
+                                    a
+                                    time that suits you.
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="accordion-item">
+                            <h3 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#faq5" aria-expanded="false" aria-controls="faq5">
+                                    Is your team trained and insured?
+                                </button>
+                            </h3>
+                            <div id="faq5" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    Our cleaners and technicians are trained, certified and experienced, and every job
+                                    is
+                                    backed by our 100% satisfaction guarantee.
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="accordion-item">
+                            <h3 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#faq6" aria-expanded="false" aria-controls="faq6">
+                                    Do you offer emergency or 24/7 support?
+                                </button>
+                            </h3>
+                            <div id="faq6" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    Yes. Our support team is available 24/7 to answer questions and arrange urgent
+                                    cleaning
+                                    or maintenance visits.
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+                <div class="col-lg-6">
+                    <div class="faq-image">
+                        <img src="https://picsum.photos/seed/cleaning-faq/700/800"
+                            alt="Cool Cleaning Services team at work" loading="lazy">
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- No other script needed: Bootstrap's bundle (already loaded at the bottom of your page) handles the accordion -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <style>
+        .site-footer {
+            background: linear-gradient(180deg, var(--color-dark-soft) 0%, var(--color-dark) 100%);
+            color: var(--color-muted);
+            padding: 70px 0 0;
+            overflow-x: hidden;
+        }
+
+        .footer-cta {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 20px;
+            padding: 32px 36px;
+            margin-bottom: 60px;
+            border-radius: 22px;
+            background-color: var(--color-primary);
+            color: var(--color-dark);
+        }
+
+        .footer-cta h2 {
+            font-size: clamp(1.4rem, 3vw, 2rem);
+            font-weight: 800;
+            line-height: 1.25;
+            color: var(--color-dark);
+            margin: 0 0 6px;
+        }
+
+        .footer-cta p {
+            margin: 0;
+            font-size: 15px;
+            font-weight: 500;
+            color: var(--color-dark);
+        }
+
+        .footer-cta .btn-footer-quote {
+            background-color: var(--color-dark);
+            color: var(--color-light);
+            font-weight: 700;
+            font-size: 15px;
+            padding: 14px 26px;
+            border-radius: 12px;
+            border: 0;
+            white-space: nowrap;
+        }
+
+        .footer-cta .btn-footer-quote:hover {
+            background-color: var(--color-light);
+            color: var(--color-dark);
+        }
+
+        .footer-logo img {
+            height: 56px;
+            width: auto;
+            max-width: 100%;
+            border-radius: 8px;
+            margin-bottom: 18px;
+        }
+
+        .footer-about {
+            font-size: 15px;
+            line-height: 1.7;
+            color: var(--color-muted);
+            margin-bottom: 22px;
+            max-width: 340px;
+        }
+
+        .footer-social {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            padding: 0;
+            margin: 0;
+            list-style: none;
+        }
+
+        .footer-social a {
+            width: 40px;
+            height: 40px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+            border: 1px solid rgba(255, 255, 255, .25);
+            color: var(--color-light);
+            font-size: 15px;
+            transition: background-color .3s ease, color .3s ease, border-color .3s ease;
+        }
+
+        .footer-social a:hover {
+            background-color: var(--color-primary);
+            border-color: var(--color-primary);
+            color: var(--color-dark);
+        }
+
+        .site-footer h3 {
+            font-size: 18px;
+            font-weight: 800;
+            color: var(--color-light);
+            margin-bottom: 22px;
+            padding-bottom: 12px;
+            position: relative;
+        }
+
+        .site-footer h3::after {
+            content: "";
+            position: absolute;
+            left: 0;
+            bottom: 0;
+            width: 36px;
+            height: 3px;
+            border-radius: 3px;
+            background-color: var(--color-primary);
+        }
+
+        .footer-links {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .footer-links li {
+            margin-bottom: 12px;
+        }
+
+        .footer-links a {
+            color: var(--color-muted);
+            font-size: 15px;
+            transition: color .3s ease, padding-left .3s ease;
+        }
+
+        .footer-links a i {
+            color: var(--color-primary);
+            font-size: 11px;
+            margin-right: 8px;
+        }
+
+        .footer-links a:hover {
+            color: var(--color-primary);
+            padding-left: 4px;
+        }
+
+        .footer-contact {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .footer-contact li {
+            display: flex;
+            gap: 14px;
+            margin-bottom: 16px;
+            font-size: 15px;
+            line-height: 1.5;
+            overflow-wrap: anywhere;
+        }
+
+        .footer-contact li i {
+            width: 38px;
+            height: 38px;
+            flex-shrink: 0;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+            background-color: rgba(92, 242, 122, .15);
+            color: var(--color-primary);
+            font-size: 15px;
+        }
+
+        .footer-contact a {
+            color: var(--color-muted);
+        }
+
+        .footer-contact a:hover {
+            color: var(--color-primary);
+        }
+
+        .footer-bottom {
+            margin-top: 50px;
+            padding: 22px 0;
+            border-top: 1px solid rgba(255, 255, 255, .15);
+            font-size: 14px;
+        }
+
+        .footer-bottom p {
+            margin: 0;
+            color: var(--color-muted);
+        }
+
+        .footer-bottom a {
+            color: var(--color-muted);
+            margin-left: 18px;
+        }
+
+        .footer-bottom a:hover {
+            color: var(--color-primary);
+        }
+
+        .footer-top-btn {
+            width: 40px;
+            height: 40px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+            background-color: var(--color-primary);
+            color: var(--color-dark) !important;
+            margin-left: 18px;
+        }
+
+        .footer-top-btn:hover {
+            background-color: var(--color-light);
+            color: var(--color-dark) !important;
+        }
+
+        /* Laptop: wider space between columns */
+        @media (min-width: 992px) {
+            .site-footer .footer-columns {
+                --bs-gutter-x: 3rem;
+            }
+        }
+
+        /* Mobile */
+        @media (max-width: 767.98px) {
+            .site-footer {
+                padding-top: 50px;
+            }
+
+            .footer-cta {
+                padding: 26px 22px;
+                margin-bottom: 44px;
+            }
+
+            .footer-cta .btn-footer-quote {
+                width: 100%;
+                text-align: center;
+            }
+
+            .footer-bottom {
+                text-align: center;
+            }
+
+            .footer-bottom .footer-bottom-links {
+                flex-wrap: wrap;
+                margin-top: 12px;
+            }
+
+            .footer-bottom a {
+                margin: 0 9px;
+            }
+        }
+    </style>
+
+    <footer class="site-footer">
+        <div class="container">
+
+            <div class="footer-cta">
+                <div>
+                    <h2>Ready for a Cleaner, Healthier Space?</h2>
+                    <p>Get your free, no-obligation quote today.</p>
+                </div>
+                <a href="contact.html" class="btn btn-footer-quote">Get a Free Quote <i
+                        class="fa-solid fa-arrow-right ms-1"></i></a>
+            </div>
+
+            <div class="row gx-4 gy-5 footer-columns">
+
+                <div class="col-lg-4 col-md-6">
+                    <a href="index.html" class="footer-logo" aria-label="Cool Cleaning Services - Home">
+                        <img src="./assets/logo.jpg" alt="Cool Cleaning Services logo" width="180" height="56">
+                    </a>
+                    <p class="footer-about">Professional cleaning and technical maintenance services for homes, offices
+                        and
+                        commercial spaces. Cleaner spaces, healthier people.</p>
+                    <ul class="footer-social">
+                        <li><a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a></li>
+                        <li><a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a></li>
+                        <li><a href="#" aria-label="X (Twitter)"><i class="fa-brands fa-x-twitter"></i></a></li>
+                        <li><a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a></li>
+                        <li><a href="#" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a></li>
+                    </ul>
+                </div>
+
+                <div class="col-lg-2 col-md-6 col-6">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html"><i class="fa-solid fa-chevron-right"></i>Home</a></li>
+                        <li><a href="about.html"><i class="fa-solid fa-chevron-right"></i>About Us</a></li>
+                        <li><a href="services.html"><i class="fa-solid fa-chevron-right"></i>Services</a></li>
+                        <li><a href="blog.html"><i class="fa-solid fa-chevron-right"></i>Blog</a></li>
+                        <li><a href="contact.html"><i class="fa-solid fa-chevron-right"></i>Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-lg-3 col-md-6 col-6">
+                    <h3>Our Services</h3>
+                    <ul class="footer-links">
+                        <li><a href="office-cleaning.html"><i class="fa-solid fa-chevron-right"></i>Office Cleaning</a>
+                        </li>
+                        <li><a href="carpet-sofa-cleaning.html"><i class="fa-solid fa-chevron-right"></i>Carpet &amp;
+                                Mattress</a></li>
+                        <li><a href="kitchen-cleaning.html"><i class="fa-solid fa-chevron-right"></i>Kitchen
+                                Cleaning</a>
+                        </li>
+                        <li><a href="commercial-cleaning.html"><i class="fa-solid fa-chevron-right"></i>Commercial
+                                Cleaning</a></li>
+                        <li><a href="technical-services.html"><i class="fa-solid fa-chevron-right"></i>Technical
+                                Maintenance</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-lg-3 col-md-6">
+                    <h3>Contact Us</h3>
+                    <ul class="footer-contact">
+                        <li>
+                            <i class="fa-solid fa-location-dot"></i>
+                            <span>Your street address, City, Country</span>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-phone-volume"></i>
+                            <a href="tel:+000000008006442">800 6442</a>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-envelope"></i>
+                            <a href="mailto:info@yourdomain.com">info@yourdomain.com</a>
+                        </li>
+                        <li>
+                            <i class="fa-regular fa-clock"></i>
+                            <span>Open 24/7</span>
+                        </li>
+                    </ul>
+                </div>
+
+            </div>
+
+            <div class="footer-bottom d-md-flex align-items-center justify-content-between">
+                <p>&copy; 2026 Cool Cleaning Services. All rights reserved.</p>
+                <div class="footer-bottom-links d-flex align-items-center justify-content-center">
+                    <a href="privacy-policy.html">Privacy Policy</a>
+                    <a href="terms.html">Terms &amp; Conditions</a>
+                    <a href="#" class="footer-top-btn" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></a>
+                </div>
+            </div>
+
+        </div>
+    </footer>
+
+    <!-- No script tag needed for this footer -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        $(document).ready(function () {
+
+            // shrink header + shadow after scrolling
+            function checkHeader() {
+                $('.site-header').toggleClass('is-scrolled', $(window).scrollTop() > 40);
+            }
+            checkHeader();
+            $(window).on('scroll', checkHeader);
+
+            // close mobile menu after tapping a normal link (not the Services toggle)
+            $('#mainMenu .nav-link:not(.dropdown-toggle), #mainMenu .dropdown-item').on('click', function () {
+                if ($(window).width() < 992) {
+                    $('#mainMenu').collapse('hide');
+                }
+            });
+
+        });
+    </script>
+
+</body>
+
+</html>
