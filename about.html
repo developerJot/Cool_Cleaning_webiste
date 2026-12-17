@@ -79,19 +79,34 @@
                             <a class="nav-link active" href="./about.html">About Us</a>
                         </li>
                         <li class="nav-item dropdown">
-                            <a class="nav-link dropdown-toggle" href="services.html" id="servicesMenu" role="button"
+                            <a class="nav-link dropdown-toggle" href="#" id="servicesMenu" role="button"
                                 data-bs-toggle="dropdown" aria-expanded="false">Services</a>
                             <ul class="dropdown-menu" aria-labelledby="servicesMenu">
-                                <li><a class="dropdown-item" href="home-cleaning.html"><i class="fa-solid fa-house"></i>
-                                        Home Cleaning</a></li>
-                                <li><a class="dropdown-item" href="office-cleaning.html"><i
-                                            class="fa-solid fa-building"></i> Office Cleaning</a></li>
-                                <li><a class="dropdown-item" href="deep-cleaning.html"><i class="fa-solid fa-broom"></i>
+                                <li><a class="dropdown-item" href="home-cleaning.html">
+                                        <!-- <i class="fa-solid fa-house"></i> -->
+                                        AMC & Anuall cleaning contracts</a></li>
+                                <li><a class="dropdown-item" href="office-cleaning.html">
+                                        <!-- <i class="fa-solid fa-building"></i> -->
+                                        Residential Cleaning</a></li>
+                                <li><a class="dropdown-item" href="deep-cleaning.html">
+                                        <!-- <i class="fa-solid fa-broom"></i> -->
+
+                                        Commercial Cleaning</a></li>
+
+                                <li><a class="dropdown-item" href="deep-cleaning.html">
+                                        <!-- <i class="fa-solid fa-broom"></i> -->
+
                                         Deep Cleaning</a></li>
-                                <li><a class="dropdown-item" href="carpet-sofa-cleaning.html"><i
-                                            class="fa-solid fa-couch"></i> Carpet &amp; Sofa Cleaning</a></li>
-                                <li><a class="dropdown-item" href="technical-services.html"><i
-                                            class="fa-solid fa-screwdriver-wrench"></i> Technical Services</a></li>
+
+                                <li><a class="dropdown-item" href="deep-cleaning.html">
+                                        <!-- <i class="fa-solid fa-broom"></i> -->
+
+                                        Hospitality Services</a></li>
+
+                                <li><a class="dropdown-item" href="deep-cleaning.html">
+                                        <!-- <i class="fa-solid fa-broom"></i> -->
+
+                                        Manpower Services</a></li>
                             </ul>
                         </li>
                         <li class="nav-item">
@@ -222,10 +237,6 @@
     <!-- ===================================================== -->
     <!-- ADD YOUR NEXT ABOUT SECTIONS HERE                     -->
     <!-- ===================================================== -->
-
-
-
-
 
 
 
@@ -672,6 +683,458 @@
 
 
 
+
+
+    <!-- ===================================================== -->
+    <!-- ABOUT: STATS, WHO WE ARE, SERVICES, WHY CHOOSE US     -->
+    <!-- ===================================================== -->
+
+    <style>
+        .au {
+            background: var(--color-light);
+            color: var(--color-dark);
+            border-top: 1px solid rgba(11, 58, 63, .1);
+        }
+
+        .au ul {
+            list-style: none;
+            padding: 20px 0;
+            margin: 0;
+        }
+
+        .au h2 {
+            font-size: clamp(1.6rem, 4.5vw, 2.4rem);
+            font-weight: 800;
+            line-height: 1.2;
+            color: var(--color-dark);
+            margin-bottom: 18px;
+        }
+
+        .au h2 span {
+            color: #1fbf45;
+        }
+
+        .au p {
+            font-size: 15px;
+            line-height: 1.75;
+            color: var(--color-dark-soft);
+        }
+
+        .au-badge {
+            display: inline-block;
+            font-size: 13px;
+            font-weight: 700;
+            color: var(--color-dark);
+            padding: 6px 18px;
+            border-radius: 50px;
+            background: rgba(92, 242, 122, .4);
+            margin-bottom: 16px;
+        }
+
+        .au-pad {
+            padding: 60px 0;
+        }
+
+        /* ---------- stats (separate section) ---------- */
+        .au-stats-section {
+            padding: 50px 0;
+            background: var(--color-light);
+        }
+
+        .au-stats {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 22px 10px;
+            background: #fff;
+            border: 1px solid rgba(6, 34, 43, .08);
+            border-radius: 22px;
+            box-shadow: 0 10px 30px rgba(6, 34, 43, .08);
+            padding: 24px 12px;
+            text-align: center;
+        }
+
+        .au-stats li:last-child {
+            grid-column: 1 / -1;
+        }
+
+        .au-stats i {
+            display: block;
+            font-size: 26px;
+            color: #1fbf45;
+            margin-bottom: 8px;
+        }
+
+        .au-stats strong {
+            display: block;
+            font-size: 24px;
+            font-weight: 800;
+            line-height: 1.3;
+        }
+
+        .au-stats strong.sm {
+            font-size: 17px;
+            line-height: 1.7;
+        }
+
+        .au-stats span {
+            display: block;
+            font-size: 13px;
+            color: var(--color-dark-soft);
+        }
+
+        /* ---------- who we are ---------- */
+        .au-photos {
+            position: relative;
+            padding: 0 0 60px;
+        }
+
+        .au-photos img {
+            width: 100%;
+            object-fit: cover;
+            border-radius: 22px;
+            display: block;
+        }
+
+        .au-photos .main {
+            height: 300px;
+        }
+
+        .au-photos .small {
+            position: absolute;
+            right: 0;
+            bottom: 0;
+            width: 55%;
+            height: 160px;
+            border: 6px solid #fff;
+            box-shadow: 0 14px 35px rgba(6, 34, 43, .2);
+        }
+
+        .au-goal {
+            height: 100%;
+            padding: 28px 24px;
+            border-radius: 22px;
+            background: linear-gradient(160deg, rgba(92, 242, 122, .28), rgba(92, 242, 122, .06));
+        }
+
+        .au-goal i {
+            width: 56px;
+            height: 56px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+            background: #1fbf45;
+            color: #fff;
+            font-size: 22px;
+            margin-bottom: 16px;
+        }
+
+        .au-goal h3 {
+            font-size: 21px;
+            font-weight: 800;
+        }
+
+        .au-goal p {
+            margin: 0;
+        }
+
+        /* ---------- services ---------- */
+        .au-services {
+            text-align: center;
+            background: linear-gradient(rgba(6, 34, 43, .93), rgba(6, 34, 43, .93)), url('https://images.unsplash.com/photo-1580256081112-e49377338b7f?auto=format&fit=crop&w=1600&q=70') center / cover;
+        }
+
+        .au.au-services h2 {
+            color: #fff;
+            margin-bottom: 32px;
+        }
+
+        .au-services-list {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 14px;
+        }
+
+        .au-services-list li {
+            width: calc((100% - 14px) / 2);
+        }
+
+        .au-service {
+            height: 100%;
+            padding: 24px 10px;
+            border-radius: 18px;
+            border: 1px solid rgba(255, 255, 255, .15);
+            background: rgba(255, 255, 255, .07);
+            color: #fff;
+            font-weight: 700;
+            font-size: 14px;
+            transition: background-color .3s, border-color .3s;
+        }
+
+        .au-service:hover {
+            background: rgba(92, 242, 122, .18);
+            border-color: #5cf27a;
+        }
+
+        .au-service i {
+            display: block;
+            font-size: 30px;
+            color: #5cf27a;
+            margin-bottom: 12px;
+        }
+
+        /* ---------- why choose us ---------- */
+        .au-why-img {
+            width: 100%;
+            height: 260px;
+            object-fit: cover;
+            border-radius: 22px;
+            display: block;
+        }
+
+        .au-why {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 14px;
+        }
+
+        .au-why li {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            padding: 16px 18px;
+            border-radius: 16px;
+            border: 2px solid rgba(31, 191, 69, .3);
+            font-weight: 700;
+            font-size: 14px;
+        }
+
+        .au-why li i {
+            font-size: 22px;
+            color: #1fbf45;
+            width: 30px;
+            text-align: center;
+            flex-shrink: 0;
+        }
+
+        /* ---------- 576px and up ---------- */
+        @media (min-width: 576px) {
+            .au-stats {
+                grid-template-columns: repeat(3, 1fr);
+            }
+
+            .au-stats li:last-child {
+                grid-column: auto;
+            }
+
+            .au-photos {
+                padding: 0 40px 70px 0;
+            }
+
+            .au-photos .main {
+                height: 380px;
+            }
+
+            .au-photos .small {
+                height: 200px;
+                border-width: 8px;
+            }
+
+            .au-why {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .au-goal {
+                padding: 32px;
+            }
+        }
+
+        /* ---------- 768px and up ---------- */
+        @media (min-width: 768px) {
+            .au-services-list li {
+                width: calc((100% - 42px) / 4);
+            }
+
+            .au-why-img {
+                height: 340px;
+            }
+        }
+
+        /* ---------- 992px and up ---------- */
+        @media (min-width: 992px) {
+            .au-pad {
+                padding: 90px 0;
+            }
+
+            .au-stats-section {
+                padding-top: 70px;
+                padding-bottom: 20px;
+                /* padding: 70px 0; */
+            }
+
+            .au-stats {
+                grid-template-columns: repeat(5, 1fr);
+                padding: 28px 16px;
+            }
+
+            .au-photos {
+                padding: 0 60px 70px 0;
+            }
+
+            .au-photos .main {
+                height: 440px;
+            }
+
+            .au-photos .small {
+                height: 220px;
+            }
+
+            .au-goal {
+                padding: 36px;
+            }
+
+            .au-why-img {
+                height: 100%;
+                min-height: 320px;
+            }
+        }
+    </style>
+
+    <!-- Stats -->
+    <section class="au au-stats-section" aria-label="Company highlights">
+        <div class="container">
+            <ul class="au-stats">
+                <li><i class="fa-solid fa-award"></i><strong>8+</strong><span>Years of Experience</span></li>
+                <li><i class="fa-solid fa-users"></i><strong>100+</strong><span>Trained Professionals</span></li>
+                <li><i class="fa-solid fa-location-dot"></i><strong class="sm">Dubai &amp; Abu
+                        Dhabi</strong><span>Service
+                        Coverage</span></li>
+                <li><i class="fa-solid fa-van-shuttle"></i><strong>3+</strong><span>Service Vans Across UAE</span></li>
+                <li><i class="fa-solid fa-handshake"></i><strong>4</strong><span>Active Trade Licenses</span></li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- Who We Are -->
+    <section class="au au-pad" aria-labelledby="who-title">
+        <div class="container">
+            <div class="row align-items-center g-4 g-lg-5">
+                <div class="col-lg-6">
+                    <div class="au-photos">
+                        <img class="main"
+                            src="https://images.unsplash.com/photo-1758273238415-01ec03d9ef27?auto=format&fit=crop&w=900&q=70"
+                            alt="Woman mopping a bright living room floor" loading="lazy">
+                        <img class="small"
+                            src="https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=600&q=70"
+                            alt="Cleaner at work beside a glass panel" loading="lazy">
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <span class="au-badge">Who We Are</span>
+                    <h2 id="who-title">Your Trusted Service Partner <span>in the UAE</span></h2>
+                    <p>Cool Cool Technical Services Co. L.L.C. is a UAE-based service solutions company committed
+                        to delivering reliable, professional and high-quality cleaning, housekeeping, hospitality,
+                        manpower and family support services across Dubai and Abu Dhabi.</p>
+                    <p>We provide flexible, customised and dependable solutions that help our clients maintain
+                        clean, safe and efficient environments with consistent service standards.</p>
+                </div>
+            </div>
+
+            <!-- Mission and Vision -->
+            <div class="row g-4 mt-2 mt-lg-4">
+                <div class="col-md-6">
+                    <div class="au-goal">
+                        <i class="fa-solid fa-bullseye"></i>
+                        <h3>Our Mission</h3>
+                        <p>To deliver dependable service solutions through skilled people, professional management
+                            and consistent quality, while building long-term relationships with our clients.</p>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="au-goal">
+                        <i class="fa-solid fa-eye"></i>
+                        <h3>Our Vision</h3>
+                        <p>To become one of the UAE’s most trusted service solutions providers, recognised for
+                            operational excellence, customer satisfaction and the quality of our people.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services -->
+    <section class="au au-services au-pad" aria-labelledby="au-services-title">
+        <div class="container">
+            <span class="au-badge" style="background:#5cf27a">What We Do</span>
+            <h2 id="au-services-title">Our <span>Services</span></h2>
+            <ul class="au-services-list">
+                <li>
+                    <div class="au-service"><i class="fa-solid fa-broom"></i>Cleaning Services</div>
+                </li>
+                <li>
+                    <div class="au-service"><i class="fa-solid fa-bed"></i>Housekeeping Services</div>
+                </li>
+                <li>
+                    <div class="au-service"><i class="fa-solid fa-bell-concierge"></i>Hospitality Staffing</div>
+                </li>
+                <li>
+                    <div class="au-service"><i class="fa-solid fa-people-group"></i>Manpower Solutions</div>
+                </li>
+                <li>
+                    <div class="au-service"><i class="fa-solid fa-screwdriver-wrench"></i>Building Maintenance</div>
+                </li>
+                <li>
+                    <div class="au-service"><i class="fa-solid fa-bucket"></i>Janitorial Services</div>
+                </li>
+                <li>
+                    <div class="au-service"><i class="fa-solid fa-children"></i>Nannies &amp; Babysitters</div>
+                </li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="au au-pad" aria-labelledby="why-title">
+        <div class="container">
+            <div class="row g-4 g-lg-5">
+                <div class="col-lg-5">
+                    <img class="au-why-img"
+                        src="https://images.unsplash.com/photo-1713110824336-f78c320dcf8e?auto=format&fit=crop&w=900&q=70"
+                        alt="Gloved hands cleaning a chair" loading="lazy">
+                </div>
+                <div class="col-lg-7">
+                    <span class="au-badge">Our Strengths</span>
+                    <h2 id="why-title">Why <span>Choose Us?</span></h2>
+                    <ul class="au-why">
+                        <li><i class="fa-solid fa-award"></i>Professional &amp; Trained Workforce</li>
+                        <li><i class="fa-solid fa-sliders"></i>Flexible Solutions</li>
+                        <li><i class="fa-solid fa-shield-halved"></i>Quality &amp; Reliability</li>
+                        <li><i class="fa-solid fa-user-check"></i>Strong Supervision</li>
+                        <li><i class="fa-solid fa-handshake"></i>Customer Focused</li>
+                        <li><i class="fa-solid fa-arrow-trend-up"></i>Long-Term Partnership</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
     <!-- ===================================================== -->
     <!-- TESTIMONIALS SECTION                                  -->
     <!-- ===================================================== -->
@@ -945,24 +1408,6 @@
     </section>
 
     <!-- No script tag needed: Bootstrap's carousel (already loaded) handles the 5 second auto scroll and the arrows -->
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 
 
