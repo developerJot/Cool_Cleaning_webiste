@@ -1,0 +1,715 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Commercial Cleaning Services in Dubai &amp; Abu Dhabi | Cool Cleaning Services</title>
+    <meta name="description"
+        content="Commercial cleaning for offices, shops, schools, clinics and warehouses in Dubai and Abu Dhabi.">
+    <link rel="canonical" href="https://www.yourdomain.com/commercial-cleaning.html">
+    <link rel="icon" href="images/favicon.png">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="./assets/style.css">
+    <style>
+        .about-banner {
+            position: relative;
+            display: flex;
+            align-items: center;
+            min-height: 520px;
+            padding: 130px 0 70px;
+            background: linear-gradient(90deg, var(--color-dark) 35%, transparent 75%), url('./assets/img/about/about-banner.png') center right/cover no-repeat
+        }
+
+        .about-banner::before {
+            content: "";
+            position: absolute;
+            inset: 0 0 auto;
+            height: 110px;
+            background: linear-gradient(var(--color-dark), transparent)
+        }
+
+        .about-banner .container {
+            position: relative
+        }
+
+        .about-banner-badge {
+            display: inline-flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            font-size: 14px;
+            font-weight: 600;
+            padding: 6px 16px;
+            border-radius: 50px;
+            background: var(--color-dark-soft);
+            margin-bottom: 20px
+        }
+
+        .about-banner-badge a {
+            color: var(--color-light)
+        }
+
+        .about-banner h1 {
+            font-size: clamp(2rem, 4.5vw, 3rem);
+            font-weight: 800;
+            line-height: 1.15;
+            margin-bottom: 18px
+        }
+
+        .about-banner h1 span,
+        .text-brand {
+            color: var(--color-primary)
+        }
+
+        .about-banner p {
+            max-width: 500px;
+            margin-bottom: 28px
+        }
+
+        .hs-stats {
+            background: var(--color-dark-soft);
+            padding: 24px 0;
+            font-weight: 700
+        }
+
+        .hs-stats i {
+            color: var(--color-primary);
+            font-size: 28px;
+            width: 40px;
+            text-align: center
+        }
+
+        .amc {
+            background: var(--color-light);
+            color: var(--color-dark);
+            padding: 60px 0
+        }
+
+        .amc ul {
+            list-style: none;
+            padding: 0;
+            margin: 0
+        }
+
+        .amc h2 {
+            font-size: clamp(1.6rem, 4.5vw, 2.4rem);
+            font-weight: 800;
+            margin-bottom: 16px
+        }
+
+        .amc h2 span {
+            color: var(--color-dark-soft)
+        }
+
+        .amc p {
+            font-size: 15px;
+            line-height: 1.75;
+            color: var(--color-dark-soft)
+        }
+
+        .amc-badge {
+            display: inline-block;
+            font-size: 13px;
+            font-weight: 700;
+            color: var(--color-dark);
+            padding: 6px 18px;
+            border-radius: 50px;
+            background: color-mix(in srgb, var(--color-primary) 40%, transparent);
+            margin-bottom: 16px
+        }
+
+        .amc-head {
+            max-width: 640px;
+            margin: 0 auto 36px;
+            text-align: center
+        }
+
+        .amc-img {
+            width: 100%;
+            height: 320px;
+            object-fit: cover;
+            border-radius: 22px
+        }
+
+        .amc-list li {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 12px;
+            font-size: 15px;
+            font-weight: 600
+        }
+
+        .amc-list i {
+            width: 22px;
+            height: 22px;
+            flex-shrink: 0;
+            display: grid;
+            place-items: center;
+            border-radius: 50%;
+            background: var(--color-dark);
+            color: var(--color-primary);
+            font-size: 11px
+        }
+
+        .amc-dark {
+            background: var(--color-dark);
+            color: var(--color-light)
+        }
+
+        .amc-dark h2,
+        .amc-dark h2 span {
+            color: var(--color-light)
+        }
+
+        .amc-dark h2 span {
+            color: var(--color-primary)
+        }
+
+        .amc-dark .amc-badge {
+            background: var(--color-primary)
+        }
+
+        .amc-opt-card {
+            height: 100%;
+            padding: 28px 18px;
+            text-align: center;
+            border-radius: 18px;
+            font-weight: 800;
+            border: 1px solid color-mix(in srgb, var(--color-light) 15%, transparent);
+            background: color-mix(in srgb, var(--color-light) 7%, transparent);
+            transition: .3s
+        }
+
+        .amc-opt-card:hover {
+            border-color: var(--color-primary);
+            background: color-mix(in srgb, var(--color-primary) 18%, transparent)
+        }
+
+        .amc-opt-card i {
+            display: block;
+            font-size: 32px;
+            margin-bottom: 14px;
+            color: var(--color-primary)
+        }
+
+        .amc-faq .accordion-item {
+            margin-bottom: 12px;
+            overflow: hidden;
+            border-radius: 14px;
+            background: var(--color-light);
+            border: 1px solid color-mix(in srgb, var(--color-dark-soft) 12%, transparent)
+        }
+
+        .amc-faq .accordion-button {
+            font-weight: 700;
+            background: var(--color-light);
+            color: var(--color-dark);
+            box-shadow: none
+        }
+
+        .amc-faq .accordion-button:not(.collapsed),
+        .amc-faq .accordion-body {
+            background: color-mix(in srgb, var(--color-primary) 22%, transparent)
+        }
+
+        .amc-faq .accordion-button:focus-visible {
+            box-shadow: 0 0 0 3px var(--color-primary)
+        }
+
+        .amc-cta-box {
+            overflow: hidden;
+            border-radius: 26px;
+            background: var(--color-dark);
+            color: var(--color-light)
+        }
+
+        .amc-cta-info,
+        .amc-form {
+            padding: 32px 24px
+        }
+
+        .amc-cta-box h2,
+        .amc-cta-box p,
+        .amc-cta-info a {
+            color: var(--color-light)
+        }
+
+        .amc-cta-box h2 span {
+            color: var(--color-primary)
+        }
+
+        .amc-form {
+            height: 100%;
+            background: var(--color-light);
+            color: var(--color-dark)
+        }
+
+        .amc-form .form-control,
+        .amc-form .form-select {
+            min-height: 52px;
+            border-radius: 12px;
+            font-size: 14px
+        }
+
+        .amc-form .btn-quote {
+            width: 100%;
+            padding: 14px;
+            background: var(--color-dark);
+            border-color: var(--color-dark);
+            color: var(--color-primary)
+        }
+
+        .amc-form .btn-quote:hover {
+            background: var(--color-primary);
+            color: var(--color-dark)
+        }
+
+        @media(min-width:992px) {
+            .amc {
+                padding: 90px 0
+            }
+
+            .amc-img {
+                height: 400px
+            }
+
+            .amc-cta-info,
+            .amc-form {
+                padding: 48px
+            }
+        }
+
+        @media(max-width:767.98px) {
+            .about-banner {
+                min-height: auto;
+                padding: 110px 0 56px;
+                background: linear-gradient(color-mix(in srgb, var(--color-dark) 94%, transparent), color-mix(in srgb, var(--color-dark) 80%, transparent)), url('./assets/img/contact/contact-banner.png') center/cover no-repeat
+            }
+
+            .amc-img {
+                height: 240px
+            }
+        }
+
+        .amc-step {
+            height: 100%;
+            padding: 24px 16px;
+            text-align: center;
+            border-radius: 18px;
+            border: 2px solid color-mix(in srgb, var(--color-primary) 30%, transparent)
+        }
+
+        .amc-step i {
+            width: 60px;
+            height: 60px;
+            display: inline-grid;
+            place-items: center;
+            border-radius: 50%;
+            background: var(--color-dark);
+            color: var(--color-primary);
+            font-size: 24px;
+            margin-bottom: 14px
+        }
+
+        .amc-step h3 {
+            font-size: 16px;
+            font-weight: 800
+        }
+    </style>
+</head>
+
+<body>
+
+    <header class="site-header">
+        <div class="container">
+            <nav class="navbar navbar-expand-lg" aria-label="Main navigation">
+
+                <a class="navbar-brand" href="./index.html" aria-label="Cool Cleaning Services - Home">
+                    <img src="./assets/logo.png" alt="Cool Cleaning Services logo" width="180" height="52">
+                </a>
+
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainMenu"
+                    aria-controls="mainMenu" aria-expanded="false" aria-label="Toggle navigation">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+
+                <div class="collapse navbar-collapse" id="mainMenu">
+                    <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+                        <li class="nav-item">
+                            <a class="nav-link" href="./index.html">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="./about.html">About Us</a>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" id="servicesMenu" role="button"
+                                data-bs-toggle="dropdown" aria-expanded="false">Services</a>
+                            <ul class="dropdown-menu" aria-labelledby="servicesMenu">
+                                <li><a class="dropdown-item" href="./AMC.html">
+                                        <!-- <i class="fa-solid fa-house"></i> -->
+                                        AMC &amp; Annual Cleaning Contracts</a></li>
+
+                                <li><a class="dropdown-item" href="./resedential.html">
+                                        <!-- <i class="fa-solid fa-building"></i> -->
+                                        Residential Cleaning</a></li>
+
+                                <li><a class="dropdown-item active" href="./commercial.html">
+                                        <!-- <i class="fa-solid fa-broom"></i> -->
+                                        Commercial Cleaning</a></li>
+
+                                <li><a class="dropdown-item" href="./deep-cleaning.html">
+                                        <!-- <i class="fa-solid fa-broom"></i> -->
+                                        Deep Cleaning</a></li>
+
+                                <li><a class="dropdown-item" href="./hospitality.html">
+                                        <!-- <i class="fa-solid fa-broom"></i> -->
+                                        Hospitality Services</a></li>
+
+                                <li><a class="dropdown-item" href="./manpower.html">
+                                        <!-- <i class="fa-solid fa-broom"></i> -->
+                                        Manpower Services</a></li>
+                                <li><a class="dropdown-item" href="./pricing.html">
+                                        <!-- <i class="fa-solid fa-broom"></i> -->
+                                        Pricing List</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="blog.html">Blog</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="./contact.html">Contact</a>
+                        </li>
+                    </ul>
+
+                    <div class="header-actions d-lg-flex align-items-lg-center gap-3">
+                        <div class="dropdown lang-dropdown">
+                            <a class="lang-toggle dropdown-toggle" href="./index.html" id="langMenu" role="button"
+                                data-bs-toggle="dropdown" data-bs-display="static" aria-expanded="false"
+                                aria-label="Choose language">
+                                <span><i class="fa-solid fa-globe"></i> EN</span>
+                            </a>
+                            <ul class="dropdown-menu dropdown-menu-lg-end" aria-labelledby="langMenu">
+                                <li><a class="dropdown-item is-current" href="./index.html" hreflang="en"
+                                        lang="en">English</a></li>
+                                <li><a class="dropdown-item" href="./arabicIndex.html" hreflang="ar"
+                                        lang="ar">العربية</a>
+                                </li>
+                            </ul>
+                        </div>
+                        <a href="tel:+000000008006442" class="header-phone" aria-label="Call us">
+                            <i class="fa-solid fa-phone-volume"></i> 800 6442
+                        </a>
+                        <a href="contact.html" class="btn btn-quote">Get a Free Quote <i
+                                class="fa-solid fa-arrow-right ms-1"></i></a>
+                    </div>
+                </div>
+
+            </nav>
+        </div>
+    </header>
+
+    <section class="about-banner">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-7 col-xl-6">
+                    <span class="about-banner-badge"><i class="fa-solid fa-house text-brand"></i><a
+                            href="index.html">Home</a> &gt; <a href="services.html">Services</a> &gt; <span
+                            class="text-brand">Commercial Cleaning</span></span>
+                    <h1>Commercial Cleaning <span>Services in Dubai &amp; Abu Dhabi</span></h1>
+                    <p>A workplace that is always ready for visitors. Scheduled cleaning for offices, shops, schools,
+                        clinics, warehouses and shared building areas.</p>
+                    <div class="d-flex flex-wrap gap-3">
+                        <a href="#contact" class="btn btn-quote"><i class="fa-solid fa-calendar-days me-2"></i>Book a
+                            Site Survey</a>
+                        <a href="https://wa.me/0000000000" class="btn btn-quote"><i
+                                class="fa-brands fa-whatsapp me-2"></i>WhatsApp 800 6442</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="hs-stats">
+        <div class="container">
+            <div class="row g-3">
+                <div class="col-sm-6 col-lg-3 d-flex align-items-center gap-3"><i class="fa-solid fa-award"></i>8+
+                    Years’ Experience</div>
+                <div class="col-sm-6 col-lg-3 d-flex align-items-center gap-3"><i class="fa-solid fa-users"></i>100+
+                    Trained Staff</div>
+                <div class="col-sm-6 col-lg-3 d-flex align-items-center gap-3"><i
+                        class="fa-solid fa-screwdriver-wrench"></i>Professional Equipment</div>
+                <div class="col-sm-6 col-lg-3 d-flex align-items-center gap-3"><i
+                        class="fa-solid fa-location-dot"></i>Dubai &amp; Abu Dhabi</div>
+            </div>
+        </div>
+    </div>
+
+    <section class="amc">
+        <div class="container">
+            <div class="row align-items-center g-4 g-lg-5">
+                <div class="col-lg-6"><img class="amc-img" src="./assets/img/about/group-cleaning.jpg"
+                        alt="Commercial cleaning team" loading="lazy"></div>
+                <div class="col-lg-6">
+                    <span class="amc-badge">Commercial Cleaning</span>
+                    <h2>Keep Your Business <span>Clean and Professional</span></h2>
+                    <p>We provide scheduled and on-demand cleaning for all types of commercial spaces, with the
+                        flexibility to work before, during or after business hours, so your operation keeps moving.</p>
+                    <h3 class="h5 fw-bold mt-4 mb-3">Our Commercial Cleaning Includes</h3>
+                    <ul class="amc-list">
+                        <li><i class="fa-solid fa-check"></i>Daily, weekly or monthly office cleaning</li>
+                        <li><i class="fa-solid fa-check"></i>Lobbies, corridors, lifts and common areas</li>
+                        <li><i class="fa-solid fa-check"></i>Retail, showroom and back-of-house cleaning</li>
+                        <li><i class="fa-solid fa-check"></i>Machine scrubbing and polishing of marble, tile and hard
+                            floors</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="amc amc-dark">
+        <div class="container">
+            <div class="amc-head"><span class="amc-badge">Perfect For</span>
+                <h2>Ideal <span>For</span></h2>
+            </div>
+            <div class="row g-3">
+                <div class="col-6 col-lg-3">
+                    <div class="amc-opt-card"><i class="fa-solid fa-building"></i>Offices</div>
+                </div>
+                <div class="col-6 col-lg-3">
+                    <div class="amc-opt-card"><i class="fa-solid fa-cart-shopping"></i>Retail &amp; Showrooms</div>
+                </div>
+                <div class="col-6 col-lg-3">
+                    <div class="amc-opt-card"><i class="fa-solid fa-graduation-cap"></i>Schools &amp; Clinics</div>
+                </div>
+                <div class="col-6 col-lg-3">
+                    <div class="amc-opt-card"><i class="fa-solid fa-warehouse"></i>Warehouses &amp; Facilities</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="amc">
+        <div class="container">
+            <div class="amc-head"><span class="amc-badge">How It Works</span>
+                <h2>Our <span>Cleaning Process</span></h2>
+            </div>
+            <div class="row g-3 row-cols-1 row-cols-sm-2 row-cols-lg-5">
+                <div class="col">
+                    <div class="amc-step"><i class="fa-solid fa-clipboard-list"></i>
+                        <h3>1. Understand Your Needs</h3>
+                        <p class="mb-0">Site visit and requirement review.</p>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="amc-step"><i class="fa-solid fa-calendar-check"></i>
+                        <h3>2. Plan &amp; Schedule</h3>
+                        <p class="mb-0">A cleaning plan tailored to your space and operations.</p>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="amc-step"><i class="fa-solid fa-users"></i>
+                        <h3>3. Deploy Our Team</h3>
+                        <p class="mb-0">Trained, uniformed and supervised staff on site.</p>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="amc-step"><i class="fa-solid fa-shield-halved"></i>
+                        <h3>4. Monitor &amp; Report</h3>
+                        <p class="mb-0">Regular checks and service reports for full visibility.</p>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="amc-step"><i class="fa-solid fa-arrows-rotate"></i>
+                        <h3>5. Keep Improving</h3>
+                        <p class="mb-0">We review, follow up and adjust for the best results.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="amc amc-faq pt-0">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4"><span class="amc-badge">FAQs</span>
+                    <h2>Common <span>Questions</span></h2>
+                    <p>Can't find your answer? Call us on 800 6442.</p>
+                </div>
+                <div class="col-lg-8">
+                    <div class="accordion" id="faq">
+                        <div class="accordion-item">
+                            <h3 class="accordion-header"><button class="accordion-button collapsed" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#f1">Which businesses do you clean
+                                    for?</button></h3>
+                            <div id="f1" class="accordion-collapse collapse" data-bs-parent="#faq">
+                                <div class="accordion-body">Offices, shops, showrooms, schools, clinics, warehouses and
+                                    shared building areas.</div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h3 class="accordion-header"><button class="accordion-button collapsed" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#f2">Can you clean outside business
+                                    hours?</button></h3>
+                            <div id="f2" class="accordion-collapse collapse" data-bs-parent="#faq">
+                                <div class="accordion-body">Yes. We can work before, during or after business hours.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h3 class="accordion-header"><button class="accordion-button collapsed" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#f3">How often can cleaning be
+                                    scheduled?</button></h3>
+                            <div id="f3" class="accordion-collapse collapse" data-bs-parent="#faq">
+                                <div class="accordion-body">Office cleaning can be daily, weekly or monthly, and
+                                    on-demand cleaning is also available.</div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h3 class="accordion-header"><button class="accordion-button collapsed" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#f4">Do you polish marble and hard
+                                    floors?</button></h3>
+                            <div id="f4" class="accordion-collapse collapse" data-bs-parent="#faq">
+                                <div class="accordion-body">Yes. We provide machine scrubbing and polishing of marble,
+                                    tile and hard floors.</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="amc pt-0" id="contact">
+        <div class="container">
+            <div class="amc-cta-box">
+                <div class="row g-0">
+                    <div class="col-lg-5">
+                        <div class="amc-cta-info">
+                            <span class="amc-badge">Contact Us</span>
+                            <h2>Get a Custom Cleaning Plan <span>for Your Business</span></h2>
+                            <p>Professional and reliable commercial cleaning services in Dubai &amp; Abu Dhabi.</p>
+                            <img class="amc-img mb-3" style="height:220px" src="./assets/img/about/van.jpg"
+                                alt="CCT service van and team" loading="lazy">
+                            <p><a href="tel:8006442"><i class="fa-solid fa-phone-volume text-brand me-2"></i>800
+                                    6442</a></p>
+                            <p><a href="mailto:info@cooltechnicalservices.ae"><i
+                                        class="fa-solid fa-envelope text-brand me-2"></i>info@cooltechnicalservices.ae</a>
+                            </p>
+                        </div>
+                    </div>
+                    <div class="col-lg-7">
+                        <form class="amc-form" action="#" method="post">
+                            <h3 class="h4 fw-bold mb-3">Book a Site Survey</h3>
+                            <div class="row g-3">
+                                <div class="col-sm-6"><input type="text" class="form-control" name="company"
+                                        placeholder="Company *" aria-label="Company" required></div>
+                                <div class="col-sm-6"><input type="text" class="form-control" name="name"
+                                        placeholder="Contact Name *" aria-label="Contact name" required></div>
+                                <div class="col-sm-6"><input type="tel" class="form-control" name="phone"
+                                        placeholder="Phone *" aria-label="Phone" required></div>
+                                <div class="col-sm-6"><input type="email" class="form-control" name="email"
+                                        placeholder="Email *" aria-label="Email" required></div>
+                                <div class="col-sm-6"><input type="text" class="form-control" name="location"
+                                        placeholder="Location *" aria-label="Location" required></div>
+                                <div class="col-sm-6"><select class="form-select" name="space"
+                                        aria-label="Type of space">
+                                        <option value="">Type of space</option>
+                                        <option>Office</option>
+                                        <option>Retail or showroom</option>
+                                        <option>School or clinic</option>
+                                        <option>Warehouse or facility</option>
+                                    </select></div>
+                                <div class="col-12"><textarea class="form-control" name="message" rows="3"
+                                        placeholder="Tell us what you need" aria-label="Message"></textarea></div>
+                                <div class="col-12"><button type="submit" class="btn btn-quote">Send Request</button>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-cta">
+                <div>
+                    <h2>Ready for a Cleaner, Healthier Space?</h2>
+                    <p>Get your free, no-obligation quote today.</p>
+                </div>
+                <a href="contact.html" class="btn btn-footer-quote">Get a Free Quote <i
+                        class="fa-solid fa-arrow-right ms-1"></i></a>
+            </div>
+            <div class="row gx-4 gy-5 footer-columns">
+                <div class="col-lg-4 col-md-6">
+                    <a href="index.html" class="footer-logo" aria-label="Cool Cleaning Services - Home"><img
+                            src="./assets/logo.png" alt="Cool Cleaning Services logo" width="180" height="56"></a>
+                    <p class="footer-about">Professional cleaning and technical maintenance services for homes, offices
+                        and commercial spaces. Cleaner spaces, healthier people.</p>
+                    <ul class="footer-social">
+                        <li><a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a></li>
+                        <li><a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a></li>
+                        <li><a href="#" aria-label="X (Twitter)"><i class="fa-brands fa-x-twitter"></i></a></li>
+                        <li><a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a></li>
+                        <li><a href="#" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 col-md-6 col-6">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html"><i class="fa-solid fa-chevron-right"></i>Home</a></li>
+                        <li><a href="about.html"><i class="fa-solid fa-chevron-right"></i>About Us</a></li>
+                        <li><a href="services.html"><i class="fa-solid fa-chevron-right"></i>Services</a></li>
+                        <li><a href="blog.html"><i class="fa-solid fa-chevron-right"></i>Blog</a></li>
+                        <li><a href="contact.html"><i class="fa-solid fa-chevron-right"></i>Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6 col-6">
+                    <h3>Our Services</h3>
+                    <ul class="footer-links">
+                        <li><a href="office-cleaning.html"><i class="fa-solid fa-chevron-right"></i>Office Cleaning</a>
+                        </li>
+                        <li><a href="carpet-sofa-cleaning.html"><i class="fa-solid fa-chevron-right"></i>Carpet &amp;
+                                Mattress</a></li>
+                        <li><a href="kitchen-cleaning.html"><i class="fa-solid fa-chevron-right"></i>Kitchen
+                                Cleaning</a></li>
+                        <li><a href="commercial-cleaning.html"><i class="fa-solid fa-chevron-right"></i>Commercial
+                                Cleaning</a></li>
+                        <li><a href="technical-services.html"><i class="fa-solid fa-chevron-right"></i>Technical
+                                Maintenance</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h3>Contact Us</h3>
+                    <ul class="footer-contact">
+                        <li><i class="fa-solid fa-location-dot"></i><span>Your street address, City, Country</span></li>
+                        <li><i class="fa-solid fa-phone-volume"></i><a href="tel:+000000008006442">800 6442</a></li>
+                        <li><i class="fa-solid fa-envelope"></i><a
+                                href="mailto:info@yourdomain.com">info@yourdomain.com</a></li>
+                        <li><i class="fa-regular fa-clock"></i><span>Open 24/7</span></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom d-md-flex align-items-center justify-content-between">
+                <p>&copy; 2026 Cool Cleaning Services. All rights reserved.</p>
+                <div class="footer-bottom-links d-flex align-items-center justify-content-center">
+                    <a href="privacy-policy.html">Privacy Policy</a>
+                    <a href="terms.html">Terms &amp; Conditions</a>
+                    <a href="#" class="footer-top-btn" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="./assets/script.js"></script>
+</body>
+
+</html>
