@@ -186,6 +186,11 @@ a {
     color: var(--color-dark);
 }
 
+.dropdown-item.active {
+    color: black;
+    background-color: var(--color-primary);
+}
+
 /* Laptop: open dropdown on hover */
 /* Laptop: open dropdown on hover */
 @media (min-width: 992px) {
@@ -618,4 +623,14 @@ a {
     .footer-bottom a {
         margin: 0 9px;
     }
+}
+
+
+
+
+
+.dropdown-item.active,
+.dropdown-item:active {
+    color: var(--color-dark) !important;
+    background: var(--color-primary) !important;
 }
