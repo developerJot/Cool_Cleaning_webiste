@@ -62,7 +62,7 @@
             <nav class="navbar navbar-expand-lg" aria-label="Main navigation">
 
                 <a class="navbar-brand" href="./index.html" aria-label="Cool Cleaning Services - Home">
-                    <img src="./assets/logo.jpg" alt="Cool Cleaning Services logo" width="180" height="52">
+                    <img src="./assets/logo.png" alt="Cool Cleaning Services logo" width="180" height="52">
                 </a>
 
                 <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainMenu"
@@ -82,7 +82,7 @@
                             <a class="nav-link dropdown-toggle" href="#" id="servicesMenu" role="button"
                                 data-bs-toggle="dropdown" aria-expanded="false">Services</a>
                             <ul class="dropdown-menu" aria-labelledby="servicesMenu">
-                                <li><a class="dropdown-item" href="home-cleaning.html">
+                                <li><a class="dropdown-item" href="./AMC.html">
                                         <!-- <i class="fa-solid fa-house"></i> -->
                                         AMC & Anuall cleaning contracts</a></li>
                                 <li><a class="dropdown-item" href="office-cleaning.html">
@@ -241,1476 +241,1486 @@
 
 
 
-<!-- ===================================================================== -->
-<!-- ABOUT PAGE SECTIONS                                                   -->
-<!-- Paste this block in place of everything between the hero section      -->
-<!-- and the footer. All CSS is scoped under .about-page (the body class). -->
-<!-- ===================================================================== -->
-
-<style>
-    /* ---------- shared ---------- */
-    .about-page .ab {
-        background: var(--color-light);
-        color: var(--color-dark);
-        padding: 60px 0;
-        border-top: 1px solid rgba(11, 58, 63, .1);
-    }
-
-    .about-page .ab ul {
-        list-style: none;
-        padding: 0;
-        margin: 0;
-    }
-
-    .about-page .ab h2 {
-        font-size: clamp(1.6rem, 4.5vw, 2.4rem);
-        font-weight: 800;
-        line-height: 1.2;
-        color: var(--color-dark);
-        margin-bottom: 16px;
-    }
-
-    .about-page .ab h2 span {
-        color: #1fbf45;
-    }
-
-    .about-page .ab p {
-        font-size: 15px;
-        line-height: 1.75;
-        color: var(--color-dark-soft);
-    }
-
-    .about-page .ab-badge {
-        display: inline-block;
-        font-size: 13px;
-        font-weight: 700;
-        color: var(--color-dark);
-        padding: 6px 18px;
-        border-radius: 50px;
-        background: rgba(92, 242, 122, .4);
-        margin-bottom: 16px;
-    }
-
-    .about-page .ab-head {
-        max-width: 640px;
-        margin: 0 auto 36px;
-        text-align: center;
-    }
-
-    .about-page .ab-img {
-        width: 100%;
-        display: block;
-        object-fit: cover;
-        border-radius: 22px;
-    }
-
-    .about-page .ab-dark {
-        background: var(--color-dark);
-        border-top: 0;
-    }
-
-    .about-page .ab-dark h2,
-    .about-page .ab-dark p {
-        color: #fff;
-    }
-
-    .about-page .ab-dark .ab-badge {
-        background: #5cf27a;
-    }
-
-    /* ---------- 1. stats ---------- */
-    .about-page .ab-stats-section {
-        padding: 50px 0 20px;
-        border-top: 0;
-    }
-
-    .about-page .ab-stats {
-        display: grid;
-        grid-template-columns: repeat(2, 1fr);
-        gap: 22px 10px;
-        padding: 26px 12px !important;
-        background: #fff;
-        border: 1px solid rgba(6, 34, 43, .08);
-        border-radius: 22px;
-        box-shadow: 0 10px 30px rgba(6, 34, 43, .08);
-        text-align: center;
-    }
-
-    .about-page .ab-stats strong {
-        display: block;
-        font-size: 30px;
-        font-weight: 800;
-        line-height: 1.2;
-        color: var(--color-dark);
-    }
-
-    .about-page .ab-stats span {
-        display: block;
-        font-size: 13px;
-        color: var(--color-dark-soft);
-    }
-
-    /* ---------- 2. who we are ---------- */
-    .about-page .ab-photos {
-        position: relative;
-        padding: 0 0 60px;
-    }
-
-    .about-page .ab-photos .main {
-        height: 320px;
-    }
-
-    .about-page .ab-photos .small {
-        position: absolute;
-        right: 0;
-        bottom: 0;
-        width: 55%;
-        height: 170px;
-        border: 6px solid #fff;
-        box-shadow: 0 14px 35px rgba(6, 34, 43, .2);
-    }
-
-    .about-page .ab-goal {
-        height: 100%;
-        padding: 28px 24px;
-        border-radius: 22px;
-        background: linear-gradient(160deg, rgba(92, 242, 122, .28), rgba(92, 242, 122, .06));
-    }
-
-    .about-page .ab-goal i {
-        width: 56px;
-        height: 56px;
-        display: inline-flex;
-        align-items: center;
-        justify-content: center;
-        margin-bottom: 16px;
-        border-radius: 50%;
-        background: #1fbf45;
-        color: #fff;
-        font-size: 22px;
-    }
-
-    .about-page .ab-goal h3 {
-        font-size: 21px;
-        font-weight: 800;
-    }
-
-    .about-page .ab-goal p {
-        margin: 0;
-    }
-
-    /* ---------- 3. core values ---------- */
-    .about-page .ab-values {
-        display: grid;
-        grid-template-columns: 1fr;
-        gap: 16px;
-    }
-
-    .about-page .ab-value {
-        height: 100%;
-        padding: 22px 20px;
-        border-radius: 18px;
-        border: 2px solid rgba(31, 191, 69, .3);
-        background: #fff;
-    }
-
-    .about-page .ab-value i {
-        font-size: 26px;
-        color: #1fbf45;
-        margin-bottom: 12px;
-    }
-
-    .about-page .ab-value h3 {
-        font-size: 17px;
-        font-weight: 800;
-        margin-bottom: 6px;
-    }
-
-    .about-page .ab-value p {
-        font-size: 14px;
-        line-height: 1.6;
-        margin: 0;
-    }
-
-    /* ---------- 4. what we do ---------- */
-    .about-page .ab-services {
-        display: grid;
-        grid-template-columns: 1fr;
-        gap: 16px;
-    }
-
-    .about-page .ab-service {
-        display: block;
-        height: 100%;
-        padding: 26px 22px;
-        border-radius: 18px;
-        border: 1px solid rgba(255, 255, 255, .15);
-        background: rgba(255, 255, 255, .07);
-        color: #fff;
-        text-decoration: none;
-        transition: background-color .3s, border-color .3s;
-    }
-
-    .about-page .ab-service:hover,
-    .about-page .ab-service:focus-visible {
-        background: rgba(92, 242, 122, .18);
-        border-color: #5cf27a;
-    }
-
-    .about-page .ab-service i {
-        display: block;
-        font-size: 30px;
-        color: #5cf27a;
-        margin-bottom: 14px;
-    }
-
-    .about-page .ab-service h3 {
-        font-size: 18px;
-        font-weight: 800;
-        color: #fff;
-        margin-bottom: 8px;
-    }
-
-    .about-page .ab-service p {
-        font-size: 14px;
-        line-height: 1.6;
-        margin: 0 0 12px;
-        color: rgba(255, 255, 255, .85);
-    }
-
-    .about-page .ab-service-more {
-        font-size: 13px;
-        font-weight: 700;
-        color: #5cf27a;
-    }
-
-    /* ---------- 5. industries ---------- */
-    .about-page .ab-industries {
-        display: flex;
-        flex-wrap: wrap;
-        justify-content: center;
-        gap: 12px;
-    }
-
-    .about-page .ab-industries li {
-        display: inline-flex;
-        align-items: center;
-        gap: 10px;
-        padding: 12px 20px;
-        border-radius: 50px;
-        border: 2px solid rgba(31, 191, 69, .3);
-        background: #fff;
-        font-size: 14px;
-        font-weight: 700;
-    }
-
-    .about-page .ab-industries li i {
-        color: #1fbf45;
-        font-size: 16px;
-    }
-
-    /* ---------- 6. quality steps ---------- */
-    .about-page .ab-steps {
-        counter-reset: abstep;
-        display: grid;
-        grid-template-columns: 1fr;
-        gap: 14px;
-    }
-
-    .about-page .ab-steps li {
-        counter-increment: abstep;
-        display: flex;
-        align-items: center;
-        gap: 16px;
-        padding: 18px 20px;
-        border-radius: 16px;
-        background: linear-gradient(160deg, rgba(92, 242, 122, .22), rgba(92, 242, 122, .05));
-        font-size: 15px;
-        font-weight: 600;
-    }
-
-    .about-page .ab-steps li::before {
-        content: counter(abstep);
-        width: 36px;
-        height: 36px;
-        flex-shrink: 0;
-        display: inline-flex;
-        align-items: center;
-        justify-content: center;
-        border-radius: 50%;
-        background: #1fbf45;
-        color: #fff;
-        font-size: 15px;
-        font-weight: 800;
-    }
-
-    /* ---------- 7. why choose ---------- */
-    .about-page .ab-why-img {
-        height: 280px;
-    }
-
-    .about-page .ab-why {
-        display: grid;
-        grid-template-columns: 1fr;
-        gap: 14px;
-    }
-
-    .about-page .ab-why li {
-        display: flex;
-        gap: 14px;
-        padding: 16px 18px;
-        border-radius: 16px;
-        border: 2px solid rgba(31, 191, 69, .3);
-    }
-
-    .about-page .ab-why li i {
-        width: 30px;
-        flex-shrink: 0;
-        margin-top: 2px;
-        text-align: center;
-        font-size: 22px;
-        color: #1fbf45;
-    }
-
-    .about-page .ab-why strong {
-        display: block;
-        font-size: 15px;
-        font-weight: 800;
-    }
-
-    .about-page .ab-why span {
-        display: block;
-        font-size: 13.5px;
-        line-height: 1.55;
-        color: var(--color-dark-soft);
-    }
-
-    /* ---------- 8. platform partners ---------- */
-    .about-page .ab-partners-section {
-        padding: 50px 0;
-    }
-
-    .about-page .ab-partners {
-        display: flex;
-        flex-wrap: wrap;
-        justify-content: center;
-        gap: 14px;
-    }
-
-    .about-page .ab-partners li {
-        min-width: 190px;
-        padding: 18px 26px;
-        border-radius: 16px;
-        border: 1px solid rgba(6, 34, 43, .1);
-        background: #fff;
-        box-shadow: 0 8px 22px rgba(6, 34, 43, .07);
-        text-align: center;
-        font-size: 18px;
-        font-weight: 800;
-    }
-
-    /* ---------- 9. managing director ---------- */
-    .about-page .ab-md-card {
-        display: flex;
-        flex-direction: column;
-        align-items: center;
-        gap: 24px;
-        padding: 32px 24px;
-        border-radius: 22px;
-        border: 2px solid rgba(31, 191, 69, .45);
-        box-shadow: 0 10px 30px rgba(6, 34, 43, .1);
-        text-align: center;
-    }
-
-    .about-page .ab-md-photo {
-        width: 140px;
-        height: 140px;
-        flex-shrink: 0;
-        border-radius: 50%;
-        border: 3px solid rgba(92, 242, 122, .45);
-    }
-
-    .about-page .ab-md-quote {
-        font-size: 18px !important;
-        font-weight: 600;
-        line-height: 1.6 !important;
-        color: var(--color-dark) !important;
-        margin: 0 0 14px;
-    }
-
-    .about-page .ab-md-quote i {
-        margin-right: 8px;
-        color: #1fbf45;
-    }
-
-    .about-page .ab-md-name {
-        font-size: 14px;
-        color: var(--color-dark-soft);
-    }
-
-    .about-page .ab-md-name strong {
-        color: var(--color-dark);
-        font-weight: 800;
-    }
-
-    /* ---------- 10. licence strip ---------- */
-    .about-page .ab-licence-section {
-        padding: 0 0 60px;
-        border-top: 0;
-    }
-
-    .about-page .ab-licence {
-        display: flex;
-        flex-direction: column;
-        align-items: center;
-        gap: 10px;
-        padding: 22px 24px;
-        border-radius: 18px;
-        background: linear-gradient(160deg, rgba(92, 242, 122, .28), rgba(92, 242, 122, .06));
-        text-align: center;
-    }
-
-    .about-page .ab-licence h3 {
-        font-size: 17px;
-        font-weight: 800;
-        margin: 0;
-    }
-
-    .about-page .ab-licence h3 i {
-        color: #1fbf45;
-        margin-right: 6px;
-    }
-
-    .about-page .ab-licence p {
-        margin: 0;
-        font-weight: 600;
-    }
-
-    /* ---------- 11. gallery ---------- */
-    .about-page .ab-gallery {
-        display: grid;
-        grid-template-columns: repeat(2, 1fr);
-        gap: 12px;
-    }
-
-    .about-page .ab-gallery figure {
-        position: relative;
-        margin: 0;
-        overflow: hidden;
-        border-radius: 18px;
-        background: var(--color-muted);
-    }
-
-    .about-page .ab-gallery img {
-        width: 100%;
-        height: 220px;
-        display: block;
-        object-fit: cover;
-        transition: transform .5s ease;
-    }
-
-    .about-page .ab-gallery figure:hover img {
-        transform: scale(1.05);
-    }
-
-    .about-page .ab-gallery figcaption {
-        position: absolute;
-        left: 8px;
-        right: 8px;
-        bottom: 8px;
-        padding: 8px 10px;
-        border-radius: 12px;
-        background: rgba(240, 250, 244, .95);
-        text-align: center;
-        font-size: 12px;
-        font-weight: 700;
-        color: var(--color-dark);
-    }
-
-    /* ---------- 12. call to action ---------- */
-    .about-page .ab-cta-box {
-        padding: 36px 24px;
-        border-radius: 26px;
-        background: var(--color-dark);
-        color: #fff;
-    }
-
-    .about-page .ab-cta-box h2,
-    .about-page .ab-cta-box p {
-        color: #fff;
-    }
-
-    .about-page .ab-cta-box p {
-        font-size: 15px;
-    }
-
-    .about-page .ab-cta-actions {
-        display: flex;
-        flex-wrap: wrap;
-        gap: 12px;
-        margin-top: 22px;
-    }
-
-    .about-page .btn-ab-whatsapp {
-        display: inline-flex;
-        align-items: center;
-        gap: 8px;
-        padding: 10px 22px;
-        border: 2px solid #5cf27a;
-        border-radius: 50px;
-        background: transparent;
-        color: #5cf27a;
-        font-weight: 700;
-        transition: background-color .3s, color .3s;
-    }
-
-    .about-page .btn-ab-whatsapp:hover {
-        background: #5cf27a;
-        color: var(--color-dark);
-    }
-
-    .about-page .ab-contact {
-        display: grid;
-        gap: 16px;
-        margin-top: 28px;
-    }
-
-    .about-page .ab-contact li {
-        display: flex;
-        gap: 14px;
-        font-size: 14.5px;
-        line-height: 1.6;
-        color: #fff;
-    }
-
-    .about-page .ab-contact li i {
-        width: 22px;
-        flex-shrink: 0;
-        margin-top: 4px;
-        text-align: center;
-        color: #5cf27a;
-    }
-
-    .about-page .ab-contact a {
-        color: #fff;
-        text-decoration: none;
-    }
-
-    .about-page .ab-contact a:hover {
-        color: #5cf27a;
-    }
-
-    /* ---------- 576px and up ---------- */
-    @media (min-width: 576px) {
-        .about-page .ab-stats {
-            grid-template-columns: repeat(4, 1fr);
-        }
-
-        .about-page .ab-values,
-        .about-page .ab-services,
-        .about-page .ab-steps,
-        .about-page .ab-why {
-            grid-template-columns: repeat(2, 1fr);
-        }
-
-        .about-page .ab-photos {
-            padding: 0 40px 70px 0;
-        }
-
-        .about-page .ab-photos .main {
-            height: 380px;
-        }
-
-        .about-page .ab-photos .small {
-            height: 200px;
-            border-width: 8px;
-        }
-
-        .about-page .ab-goal {
-            padding: 32px;
-        }
-    }
-
-    /* ---------- 768px and up ---------- */
-    @media (min-width: 768px) {
-        .about-page .ab-gallery {
-            grid-template-columns: repeat(4, 1fr);
-        }
-
-        .about-page .ab-gallery img {
-            height: 300px;
-        }
-
-        .about-page .ab-md-card {
-            flex-direction: row;
-            padding: 40px;
-            text-align: left;
-        }
-
-        .about-page .ab-cta-box {
-            padding: 48px;
-        }
-    }
-
-    /* ---------- 992px and up ---------- */
-    @media (min-width: 992px) {
+    <!-- ===================================================================== -->
+    <!-- ABOUT PAGE SECTIONS                                                   -->
+    <!-- Paste this block in place of everything between the hero section      -->
+    <!-- and the footer. All CSS is scoped under .about-page (the body class). -->
+    <!-- ===================================================================== -->
+
+    <style>
+        /* ---------- shared ---------- */
         .about-page .ab {
-            padding: 90px 0;
-        }
-
-        .about-page .ab-stats-section {
-            padding: 70px 0 20px;
-        }
-
-        .about-page .ab-partners-section {
+            background: var(--color-light);
+            color: var(--color-dark);
             padding: 60px 0;
+            border-top: 1px solid rgba(11, 58, 63, .1);
         }
 
-        .about-page .ab-licence-section {
-            padding: 0 0 80px;
+        .about-page .ab ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
         }
 
-        .about-page .ab-photos {
-            padding: 0 60px 70px 0;
+        .about-page .ab h2 {
+            font-size: clamp(1.6rem, 4.5vw, 2.4rem);
+            font-weight: 800;
+            line-height: 1.2;
+            color: var(--color-dark);
+            margin-bottom: 16px;
         }
 
-        .about-page .ab-photos .main {
-            height: 440px;
+        .about-page .ab h2 span {
+            color: #1fbf45;
         }
 
-        .about-page .ab-photos .small {
-            height: 220px;
+        .about-page .ab p {
+            font-size: 15px;
+            line-height: 1.75;
+            color: var(--color-dark-soft);
         }
 
-        .about-page .ab-goal {
-            padding: 36px;
+        .about-page .ab-badge {
+            display: inline-block;
+            font-size: 13px;
+            font-weight: 700;
+            color: var(--color-dark);
+            padding: 6px 18px;
+            border-radius: 50px;
+            background: rgba(92, 242, 122, .4);
+            margin-bottom: 16px;
         }
 
-        .about-page .ab-values,
-        .about-page .ab-services {
-            grid-template-columns: repeat(3, 1fr);
-        }
-
-        .about-page .ab-why-img {
-            height: 100%;
-            min-height: 360px;
-        }
-
-        .about-page .ab-licence {
-            flex-direction: row;
-            justify-content: center;
-            gap: 28px;
-        }
-    }
-
-    /* ---------- our story ---------- */
-    .about-page .ab-story-img {
-        height: 100%;
-        min-height: 300px;
-    }
-
-    .about-page .ab-story-list li {
-        display: flex;
-        align-items: center;
-        gap: 12px;
-        margin-bottom: 12px;
-        font-size: 15px;
-        font-weight: 600;
-    }
-
-    .about-page .ab-story-list li i {
-        width: 22px;
-        height: 22px;
-        flex-shrink: 0;
-        display: inline-flex;
-        align-items: center;
-        justify-content: center;
-        border-radius: 50%;
-        background: #1fbf45;
-        color: #fff;
-        font-size: 11px;
-    }
-
-    .about-page .ab-story-card {
-        padding: 10px 24px;
-        border-radius: 22px;
-        text-align: center;
-        background: linear-gradient(180deg, rgba(92, 242, 122, .28), rgba(92, 242, 122, .08));
-    }
-
-    .about-page .ab-story-item {
-        position: relative;
-        padding: 28px 0;
-    }
-
-    .about-page .ab-story-item+.ab-story-item::before {
-        content: "";
-        position: absolute;
-        top: 0;
-        left: 50%;
-        width: 64px;
-        height: 2px;
-        transform: translateX(-50%);
-        background: rgba(31, 191, 69, .5);
-    }
-
-    .about-page .ab-story-item i {
-        font-size: 48px;
-        color: #1fbf45;
-        margin-bottom: 14px;
-    }
-
-    .about-page .ab-story-item h3 {
-        font-size: 20px;
-        font-weight: 800;
-        margin-bottom: 8px;
-    }
-
-    .about-page .ab-story-item p {
-        font-size: 14px;
-        line-height: 1.6;
-        margin: 0;
-    }
-
-    /* ---------- our team ---------- */
-    .about-page .ab-team-text p {
-        max-width: 380px;
-        margin-bottom: 26px;
-    }
-
-    .about-page .ab-team-card {
-        position: relative;
-        height: 100%;
-        min-height: 300px;
-        overflow: hidden;
-        border-radius: 18px;
-        background: var(--color-muted);
-    }
-
-    .about-page .ab-team-card img {
-        position: absolute;
-        inset: 0;
-        width: 100%;
-        height: 100%;
-        object-fit: cover;
-        transition: transform .5s ease;
-    }
-
-    .about-page .ab-team-card:hover img {
-        transform: scale(1.06);
-    }
-
-    .about-page .ab-team-info {
-        position: absolute;
-        left: 8px;
-        right: 8px;
-        bottom: 8px;
-        padding: 12px 10px;
-        border-radius: 14px;
-        background: rgba(240, 250, 244, .95);
-        box-shadow: 0 4px 14px rgba(6, 34, 43, .15);
-        text-align: center;
-    }
-
-    .about-page .ab-team-info h3 {
-        font-size: 14px;
-        font-weight: 800;
-        margin: 0 0 2px;
-    }
-
-    .about-page .ab-team-info span {
-        font-size: 12px;
-        color: var(--color-dark-soft);
-    }
-
-    /* ---------- testimonials ---------- */
-    .about-page .ab .carousel-inner {
-        padding: 12px 8px 20px;
-    }
-
-    .about-page .ab-testi-card {
-        display: flex;
-        align-items: center;
-        gap: 28px;
-        padding: 26px 32px;
-        border-radius: 22px;
-        background: var(--color-light);
-        border: 2px solid rgba(31, 191, 69, .45);
-        box-shadow: 0 10px 30px rgba(6, 34, 43, .1);
-    }
-
-    .about-page .ab-testi-avatar {
-        width: 100px;
-        height: 100px;
-        flex-shrink: 0;
-        border-radius: 50%;
-        object-fit: cover;
-        border: 3px solid rgba(92, 242, 122, .45);
-    }
-
-    .about-page .ab .ab-testi-quote {
-        font-size: 17px;
-        font-weight: 600;
-        line-height: 1.55;
-        color: var(--color-dark);
-        margin: 0 0 12px;
-    }
-
-    .about-page .ab-testi-quote i {
-        margin-right: 6px;
-        font-size: 18px;
-        vertical-align: top;
-    }
-
-    .about-page .ab-testi-meta {
-        display: flex;
-        align-items: center;
-        flex-wrap: wrap;
-        gap: 16px;
-    }
-
-    .about-page .ab-testi-stars {
-        color: #f5b301;
-        font-size: 16px;
-        letter-spacing: 2px;
-    }
-
-    .about-page .ab-testi-author {
-        font-size: 14px;
-        color: var(--color-dark-soft);
-    }
-
-    .about-page .ab-testi-author strong {
-        color: var(--color-dark);
-        font-weight: 800;
-    }
-
-    .about-page .ab-testi-arrows {
-        display: flex;
-        justify-content: center;
-        gap: 12px;
-    }
-
-    .about-page .ab-testi-arrow {
-        width: 42px;
-        height: 42px;
-        display: inline-flex;
-        align-items: center;
-        justify-content: center;
-        border-radius: 50%;
-        border: 2px solid #1fbf45;
-        background: transparent;
-        color: #1fbf45;
-        font-size: 15px;
-        transition: background-color .3s, color .3s;
-    }
-
-    .about-page .ab-testi-arrow:hover {
-        background: #1fbf45;
-        color: #fff;
-    }
-
-    @media (max-width: 575.98px) {
-        .about-page .ab-testi-card {
-            flex-direction: column;
-            padding: 24px 20px;
+        .about-page .ab-head {
+            max-width: 640px;
+            margin: 0 auto 36px;
             text-align: center;
         }
 
-        .about-page .ab-testi-meta {
-            justify-content: center;
+        .about-page .ab-img {
+            width: 100%;
+            display: block;
+            object-fit: cover;
+            border-radius: 22px;
         }
-    }
-</style>
 
-<!-- ===================================================== -->
-<!-- 1. STATS                                              -->
-<!-- ===================================================== -->
-<section class="ab ab-stats-section" aria-label="Company highlights">
-    <div class="container">
-        <ul class="ab-stats">
-            <li><strong>8+</strong><span>Years of experience</span></li>
-            <li><strong>100+</strong><span>Trained staff</span></li>
-            <li><strong>2</strong><span>Emirates served: Dubai &amp; Abu Dhabi</span></li>
-            <li><strong>1</strong><span>Point of contact</span></li>
-        </ul>
-    </div>
-</section>
+        .about-page .ab-dark {
+            background: var(--color-dark);
+            border-top: 0;
+        }
 
-<!-- ===================================================== -->
-<!-- 2. WHO WE ARE + VISION + MISSION                      -->
-<!-- ===================================================== -->
-<section class="ab" aria-labelledby="who-title">
-    <div class="container">
-        <div class="row align-items-center g-4 g-lg-5">
-            <div class="col-lg-6">
-                <div class="ab-photos">
+        .about-page .ab-dark h2,
+        .about-page .ab-dark p {
+            color: #fff;
+        }
 
-                    <img class="ab-img main" src="./assets/img/about/group-cleaning.jpg"
-                        alt="CCT cleaning team in green uniforms in Dubai" loading="lazy">
-                    <img class="ab-img small" src="./assets/img/about/inner-cleaning.jpg"
-                        alt="CCT cleaner carrying out deep cleaning in a Dubai apartment" loading="lazy">
-                </div>
-            </div>
-            <div class="col-lg-6">
-                <span class="ab-badge">Who We Are</span>
-                <h2 id="who-title">Cool People. Cool Services. <span>Cool Results.</span></h2>
-                <p>Cool Cool Technical Services Co. L.L.C. (CCT) is a licensed Dubai company providing cleaning,
-                    technical maintenance, hospitality support and manpower solutions to homes, businesses and
-                    hospitality operators across Dubai and Abu Dhabi.</p>
-                <p>For more than eight years, our teams have worked in homes, hotels, offices and residential
-                    communities across the UAE. Today, more than 100 trained staff and a mobile van fleet allow us
-                    to support everything from a single deep clean to annual maintenance contracts and dedicated
-                    stewarding teams, all through one accountable partner and one point of contact.</p>
-            </div>
+        .about-page .ab-dark .ab-badge {
+            background: #5cf27a;
+        }
+
+        /* ---------- 1. stats ---------- */
+        .about-page .ab-stats-section {
+            padding: 50px 0 20px;
+            border-top: 0;
+        }
+
+        .about-page .ab-stats {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 22px 10px;
+            padding: 26px 12px !important;
+            background: #fff;
+            border: 1px solid rgba(6, 34, 43, .08);
+            border-radius: 22px;
+            box-shadow: 0 10px 30px rgba(6, 34, 43, .08);
+            text-align: center;
+        }
+
+        .about-page .ab-stats strong {
+            display: block;
+            font-size: 30px;
+            font-weight: 800;
+            line-height: 1.2;
+            color: var(--color-dark);
+        }
+
+        .about-page .ab-stats span {
+            display: block;
+            font-size: 13px;
+            color: var(--color-dark-soft);
+        }
+
+        /* ---------- 2. who we are ---------- */
+        .about-page .ab-photos {
+            position: relative;
+            padding: 0 0 60px;
+        }
+
+        .about-page .ab-photos .main {
+            height: 320px;
+        }
+
+        .about-page .ab-photos .small {
+            position: absolute;
+            right: 0;
+            bottom: 0;
+            width: 55%;
+            height: 170px;
+            border: 6px solid #fff;
+            box-shadow: 0 14px 35px rgba(6, 34, 43, .2);
+        }
+
+        .about-page .ab-goal {
+            height: 100%;
+            padding: 28px 24px;
+            border-radius: 22px;
+            background: linear-gradient(160deg, rgba(92, 242, 122, .28), rgba(92, 242, 122, .06));
+        }
+
+        .about-page .ab-goal i {
+            width: 56px;
+            height: 56px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 16px;
+            border-radius: 50%;
+            background: #1fbf45;
+            color: #fff;
+            font-size: 22px;
+        }
+
+        .about-page .ab-goal h3 {
+            font-size: 21px;
+            font-weight: 800;
+        }
+
+        .about-page .ab-goal p {
+            margin: 0;
+        }
+
+        /* ---------- 3. core values ---------- */
+        .about-page .ab-values {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 16px;
+        }
+
+        .about-page .ab-value {
+            height: 100%;
+            padding: 22px 20px;
+            border-radius: 18px;
+            border: 2px solid rgba(31, 191, 69, .3);
+            background: #fff;
+        }
+
+        .about-page .ab-value i {
+            font-size: 26px;
+            color: #1fbf45;
+            margin-bottom: 12px;
+        }
+
+        .about-page .ab-value h3 {
+            font-size: 17px;
+            font-weight: 800;
+            margin-bottom: 6px;
+        }
+
+        .about-page .ab-value p {
+            font-size: 14px;
+            line-height: 1.6;
+            margin: 0;
+        }
+
+        /* ---------- 4. what we do ---------- */
+        .about-page .ab-services {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 16px;
+        }
+
+        .about-page .ab-service {
+            display: block;
+            height: 100%;
+            padding: 26px 22px;
+            border-radius: 18px;
+            border: 1px solid rgba(255, 255, 255, .15);
+            background: rgba(255, 255, 255, .07);
+            color: #fff;
+            text-decoration: none;
+            transition: background-color .3s, border-color .3s;
+        }
+
+        .about-page .ab-service:hover,
+        .about-page .ab-service:focus-visible {
+            background: rgba(92, 242, 122, .18);
+            border-color: #5cf27a;
+        }
+
+        .about-page .ab-service i {
+            display: block;
+            font-size: 30px;
+            color: #5cf27a;
+            margin-bottom: 14px;
+        }
+
+        .about-page .ab-service h3 {
+            font-size: 18px;
+            font-weight: 800;
+            color: #fff;
+            margin-bottom: 8px;
+        }
+
+        .about-page .ab-service p {
+            font-size: 14px;
+            line-height: 1.6;
+            margin: 0 0 12px;
+            color: rgba(255, 255, 255, .85);
+        }
+
+        .about-page .ab-service-more {
+            font-size: 13px;
+            font-weight: 700;
+            color: #5cf27a;
+        }
+
+        /* ---------- 5. industries ---------- */
+        .about-page .ab-industries {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 12px;
+        }
+
+        .about-page .ab-industries li {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            padding: 12px 20px;
+            border-radius: 50px;
+            border: 2px solid rgba(31, 191, 69, .3);
+            background: #fff;
+            font-size: 14px;
+            font-weight: 700;
+        }
+
+        .about-page .ab-industries li i {
+            color: #1fbf45;
+            font-size: 16px;
+        }
+
+        /* ---------- 6. quality steps ---------- */
+        .about-page .ab-steps {
+            counter-reset: abstep;
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 14px;
+        }
+
+        .about-page .ab-steps li {
+            counter-increment: abstep;
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            padding: 18px 20px;
+            border-radius: 16px;
+            background: linear-gradient(160deg, rgba(92, 242, 122, .22), rgba(92, 242, 122, .05));
+            font-size: 15px;
+            font-weight: 600;
+        }
+
+        .about-page .ab-steps li::before {
+            content: counter(abstep);
+            width: 36px;
+            height: 36px;
+            flex-shrink: 0;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+            background: #1fbf45;
+            color: #fff;
+            font-size: 15px;
+            font-weight: 800;
+        }
+
+        /* ---------- 7. why choose ---------- */
+        .about-page .ab-why-img {
+            height: 280px;
+        }
+
+        .about-page .ab-why {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 14px;
+        }
+
+        .about-page .ab-why li {
+            display: flex;
+            gap: 14px;
+            padding: 16px 18px;
+            border-radius: 16px;
+            border: 2px solid rgba(31, 191, 69, .3);
+        }
+
+        .about-page .ab-why li i {
+            width: 30px;
+            flex-shrink: 0;
+            margin-top: 2px;
+            text-align: center;
+            font-size: 22px;
+            color: #1fbf45;
+        }
+
+        .about-page .ab-why strong {
+            display: block;
+            font-size: 15px;
+            font-weight: 800;
+        }
+
+        .about-page .ab-why span {
+            display: block;
+            font-size: 13.5px;
+            line-height: 1.55;
+            color: var(--color-dark-soft);
+        }
+
+        /* ---------- 8. platform partners ---------- */
+        .about-page .ab-partners-section {
+            padding: 50px 0;
+        }
+
+        .about-page .ab-partners {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 14px;
+        }
+
+        .about-page .ab-partners li {
+            min-width: 190px;
+            padding: 18px 26px;
+            border-radius: 16px;
+            border: 1px solid rgba(6, 34, 43, .1);
+            background: #fff;
+            box-shadow: 0 8px 22px rgba(6, 34, 43, .07);
+            text-align: center;
+            font-size: 18px;
+            font-weight: 800;
+        }
+
+        /* ---------- 9. managing director ---------- */
+        .about-page .ab-md-card {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 24px;
+            padding: 32px 24px;
+            border-radius: 22px;
+            border: 2px solid rgba(31, 191, 69, .45);
+            box-shadow: 0 10px 30px rgba(6, 34, 43, .1);
+            text-align: center;
+        }
+
+        .about-page .ab-md-photo {
+            width: 140px;
+            height: 140px;
+            flex-shrink: 0;
+            border-radius: 50%;
+            border: 3px solid rgba(92, 242, 122, .45);
+        }
+
+        .about-page .ab-md-quote {
+            font-size: 18px !important;
+            font-weight: 600;
+            line-height: 1.6 !important;
+            color: var(--color-dark) !important;
+            margin: 0 0 14px;
+        }
+
+        .about-page .ab-md-quote i {
+            margin-right: 8px;
+            color: #1fbf45;
+        }
+
+        .about-page .ab-md-name {
+            font-size: 14px;
+            color: var(--color-dark-soft);
+        }
+
+        .about-page .ab-md-name strong {
+            color: var(--color-dark);
+            font-weight: 800;
+        }
+
+        /* ---------- 10. licence strip ---------- */
+        .about-page .ab-licence-section {
+            padding: 0 0 60px;
+            border-top: 0;
+        }
+
+        .about-page .ab-licence {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 10px;
+            padding: 22px 24px;
+            border-radius: 18px;
+            background: linear-gradient(160deg, rgba(92, 242, 122, .28), rgba(92, 242, 122, .06));
+            text-align: center;
+        }
+
+        .about-page .ab-licence h3 {
+            font-size: 17px;
+            font-weight: 800;
+            margin: 0;
+        }
+
+        .about-page .ab-licence h3 i {
+            color: #1fbf45;
+            margin-right: 6px;
+        }
+
+        .about-page .ab-licence p {
+            margin: 0;
+            font-weight: 600;
+        }
+
+        /* ---------- 11. gallery ---------- */
+        .about-page .ab-gallery {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 12px;
+        }
+
+        .about-page .ab-gallery figure {
+            position: relative;
+            margin: 0;
+            overflow: hidden;
+            border-radius: 18px;
+            background: var(--color-muted);
+        }
+
+        .about-page .ab-gallery img {
+            width: 100%;
+            height: 220px;
+            display: block;
+            object-fit: cover;
+            transition: transform .5s ease;
+        }
+
+        .about-page .ab-gallery figure:hover img {
+            transform: scale(1.05);
+        }
+
+        .about-page .ab-gallery figcaption {
+            position: absolute;
+            left: 8px;
+            right: 8px;
+            bottom: 8px;
+            padding: 8px 10px;
+            border-radius: 12px;
+            background: rgba(240, 250, 244, .95);
+            text-align: center;
+            font-size: 12px;
+            font-weight: 700;
+            color: var(--color-dark);
+        }
+
+        /* ---------- 12. call to action ---------- */
+        .about-page .ab-cta-box {
+            padding: 36px 24px;
+            border-radius: 26px;
+            background: var(--color-dark);
+            color: #fff;
+        }
+
+        .about-page .ab-cta-box h2,
+        .about-page .ab-cta-box p {
+            color: #fff;
+        }
+
+        .about-page .ab-cta-box p {
+            font-size: 15px;
+        }
+
+        .about-page .ab-cta-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin-top: 22px;
+        }
+
+        .about-page .btn-ab-whatsapp {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 10px 22px;
+            border: 2px solid #5cf27a;
+            border-radius: 50px;
+            background: transparent;
+            color: #5cf27a;
+            font-weight: 700;
+            transition: background-color .3s, color .3s;
+        }
+
+        .about-page .btn-ab-whatsapp:hover {
+            background: #5cf27a;
+            color: var(--color-dark);
+        }
+
+        .about-page .ab-contact {
+            display: grid;
+            gap: 16px;
+            margin-top: 28px;
+        }
+
+        .about-page .ab-contact li {
+            display: flex;
+            gap: 14px;
+            font-size: 14.5px;
+            line-height: 1.6;
+            color: #fff;
+        }
+
+        .about-page .ab-contact li i {
+            width: 22px;
+            flex-shrink: 0;
+            margin-top: 4px;
+            text-align: center;
+            color: #5cf27a;
+        }
+
+        .about-page .ab-contact a {
+            color: #fff;
+            text-decoration: none;
+        }
+
+        .about-page .ab-contact a:hover {
+            color: #5cf27a;
+        }
+
+        /* ---------- 576px and up ---------- */
+        @media (min-width: 576px) {
+            .about-page .ab-stats {
+                grid-template-columns: repeat(4, 1fr);
+            }
+
+            .about-page .ab-values,
+            .about-page .ab-services,
+            .about-page .ab-steps,
+            .about-page .ab-why {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .about-page .ab-photos {
+                padding: 0 40px 70px 0;
+            }
+
+            .about-page .ab-photos .main {
+                height: 380px;
+            }
+
+            .about-page .ab-photos .small {
+                height: 200px;
+                border-width: 8px;
+            }
+
+            .about-page .ab-goal {
+                padding: 32px;
+            }
+        }
+
+        /* ---------- 768px and up ---------- */
+        @media (min-width: 768px) {
+            .about-page .ab-gallery {
+                grid-template-columns: repeat(4, 1fr);
+            }
+
+            .about-page .ab-gallery img {
+                height: 300px;
+            }
+
+            .about-page .ab-md-card {
+                flex-direction: row;
+                padding: 40px;
+                text-align: left;
+            }
+
+            .about-page .ab-cta-box {
+                padding: 48px;
+            }
+        }
+
+        /* ---------- 992px and up ---------- */
+        @media (min-width: 992px) {
+            .about-page .ab {
+                padding: 90px 0;
+            }
+
+            .about-page .ab-stats-section {
+                padding: 70px 0 20px;
+            }
+
+            .about-page .ab-partners-section {
+                padding: 60px 0;
+            }
+
+            .about-page .ab-licence-section {
+                padding: 0 0 80px;
+            }
+
+            .about-page .ab-photos {
+                padding: 0 60px 70px 0;
+            }
+
+            .about-page .ab-photos .main {
+                height: 440px;
+            }
+
+            .about-page .ab-photos .small {
+                height: 220px;
+            }
+
+            .about-page .ab-goal {
+                padding: 36px;
+            }
+
+            .about-page .ab-values,
+            .about-page .ab-services {
+                grid-template-columns: repeat(3, 1fr);
+            }
+
+            .about-page .ab-why-img {
+                height: 100%;
+                min-height: 360px;
+            }
+
+            .about-page .ab-licence {
+                flex-direction: row;
+                justify-content: center;
+                gap: 28px;
+            }
+        }
+
+        /* ---------- our story ---------- */
+        .about-page .ab-story-img {
+            height: 100%;
+            min-height: 300px;
+        }
+
+        .about-page .ab-story-list li {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 12px;
+            font-size: 15px;
+            font-weight: 600;
+        }
+
+        .about-page .ab-story-list li i {
+            width: 22px;
+            height: 22px;
+            flex-shrink: 0;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+            background: #1fbf45;
+            color: #fff;
+            font-size: 11px;
+        }
+
+        .about-page .ab-story-card {
+            padding: 10px 24px;
+            border-radius: 22px;
+            text-align: center;
+            background: linear-gradient(180deg, rgba(92, 242, 122, .28), rgba(92, 242, 122, .08));
+        }
+
+        .about-page .ab-story-item {
+            position: relative;
+            padding: 28px 0;
+        }
+
+        .about-page .ab-story-item+.ab-story-item::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 50%;
+            width: 64px;
+            height: 2px;
+            transform: translateX(-50%);
+            background: rgba(31, 191, 69, .5);
+        }
+
+        .about-page .ab-story-item i {
+            font-size: 48px;
+            color: #1fbf45;
+            margin-bottom: 14px;
+        }
+
+        .about-page .ab-story-item h3 {
+            font-size: 20px;
+            font-weight: 800;
+            margin-bottom: 8px;
+        }
+
+        .about-page .ab-story-item p {
+            font-size: 14px;
+            line-height: 1.6;
+            margin: 0;
+        }
+
+        /* ---------- our team ---------- */
+        .about-page .ab-team-text p {
+            max-width: 380px;
+            margin-bottom: 26px;
+        }
+
+        .about-page .ab-team-card {
+            position: relative;
+            height: 100%;
+            min-height: 300px;
+            overflow: hidden;
+            border-radius: 18px;
+            background: var(--color-muted);
+        }
+
+        .about-page .ab-team-card img {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform .5s ease;
+        }
+
+        .about-page .ab-team-card:hover img {
+            transform: scale(1.06);
+        }
+
+        .about-page .ab-team-info {
+            position: absolute;
+            left: 8px;
+            right: 8px;
+            bottom: 8px;
+            padding: 12px 10px;
+            border-radius: 14px;
+            background: rgba(240, 250, 244, .95);
+            box-shadow: 0 4px 14px rgba(6, 34, 43, .15);
+            text-align: center;
+        }
+
+        .about-page .ab-team-info h3 {
+            font-size: 14px;
+            font-weight: 800;
+            margin: 0 0 2px;
+        }
+
+        .about-page .ab-team-info span {
+            font-size: 12px;
+            color: var(--color-dark-soft);
+        }
+
+        /* ---------- testimonials ---------- */
+        .about-page .ab .carousel-inner {
+            padding: 12px 8px 20px;
+        }
+
+        .about-page .ab-testi-card {
+            display: flex;
+            align-items: center;
+            gap: 28px;
+            padding: 26px 32px;
+            border-radius: 22px;
+            background: var(--color-light);
+            border: 2px solid rgba(31, 191, 69, .45);
+            box-shadow: 0 10px 30px rgba(6, 34, 43, .1);
+        }
+
+        .about-page .ab-testi-avatar {
+            width: 100px;
+            height: 100px;
+            flex-shrink: 0;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 3px solid rgba(92, 242, 122, .45);
+        }
+
+        .about-page .ab .ab-testi-quote {
+            font-size: 17px;
+            font-weight: 600;
+            line-height: 1.55;
+            color: var(--color-dark);
+            margin: 0 0 12px;
+        }
+
+        .about-page .ab-testi-quote i {
+            margin-right: 6px;
+            font-size: 18px;
+            vertical-align: top;
+        }
+
+        .about-page .ab-testi-meta {
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 16px;
+        }
+
+        .about-page .ab-testi-stars {
+            color: #f5b301;
+            font-size: 16px;
+            letter-spacing: 2px;
+        }
+
+        .about-page .ab-testi-author {
+            font-size: 14px;
+            color: var(--color-dark-soft);
+        }
+
+        .about-page .ab-testi-author strong {
+            color: var(--color-dark);
+            font-weight: 800;
+        }
+
+        .about-page .ab-testi-arrows {
+            display: flex;
+            justify-content: center;
+            gap: 12px;
+        }
+
+        .about-page .ab-testi-arrow {
+            width: 42px;
+            height: 42px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+            border: 2px solid #1fbf45;
+            background: transparent;
+            color: #1fbf45;
+            font-size: 15px;
+            transition: background-color .3s, color .3s;
+        }
+
+        .about-page .ab-testi-arrow:hover {
+            background: #1fbf45;
+            color: #fff;
+        }
+
+        @media (max-width: 575.98px) {
+            .about-page .ab-testi-card {
+                flex-direction: column;
+                padding: 24px 20px;
+                text-align: center;
+            }
+
+            .about-page .ab-testi-meta {
+                justify-content: center;
+            }
+        }
+    </style>
+
+    <!-- ===================================================== -->
+    <!-- 1. STATS                                              -->
+    <!-- ===================================================== -->
+    <section class="ab ab-stats-section" aria-label="Company highlights">
+        <div class="container">
+            <ul class="ab-stats">
+                <li><strong>8+</strong><span>Years of experience</span></li>
+                <li><strong>100+</strong><span>Trained staff</span></li>
+                <li><strong>2</strong><span>Emirates served: Dubai &amp; Abu Dhabi</span></li>
+                <li><strong>1</strong><span>Point of contact</span></li>
+            </ul>
         </div>
+    </section>
 
-    </div>
-</section>
-
-<!-- ===================================================== -->
-<!-- OUR STORY -->
-<!-- ===================================================== -->
-<section class="ab" aria-labelledby="story-title">
-    <div class="container">
-        <div class="row align-items-center g-4 g-xl-5">
-            <div class="col-lg-5">
-                <img class="ab-img ab-story-img" src="./assets/img/about/our-story-img.png"
-                    alt="Clean modern office with a cleaning trolley" loading="lazy">
-            </div>
-            <div class="col-lg-4">
-                <span class="ab-badge">Our Story</span>
-                <h2 id="story-title">About Cool Cleaning <span>Services</span></h2>
-                <p>Cool Cleaning Services was founded with a simple mission: to create cleaner, healthier, and more
-                    productive spaces for our clients. With years of experience in the cleaning and maintenance
-                    industry, we have built a reputation for reliability, professionalism, and exceptional service.
-                </p>
-                <p>We take pride in our work and always go the extra mile to ensure complete customer satisfaction.
-                </p>
-                <ul class="ab-story-list">
-                    <li><i class="fa-solid fa-check"></i> Professional &amp; Trained Staff</li>
-                    <li><i class="fa-solid fa-check"></i> Eco-Friendly Cleaning Solutions</li>
-                    <li><i class="fa-solid fa-check"></i> Affordable &amp; Flexible Services</li>
-                </ul>
-            </div>
-            <div class="col-lg-3">
-                <div class="ab-story-card">
-                    <div class="ab-story-item">
-                        <i class="fa-solid fa-bullseye"></i>
-                        <h3>Our Mission</h3>
-                        <p>To deliver professional, dependable and customer-focused services through trained
-                            personnel, responsible supervision and consistent standards.</p>
-                    </div>
-                    <div class="ab-story-item">
-                        <i class="fa-solid fa-eye"></i>
-                        <h3>Our Vision</h3>
-                        <p>To be a trusted service partner for cleaning, facilities management, hospitality and
-                            manpower solutions across the UAE.</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-</section>
-
-<!-- ===================================================== -->
-<!-- 3. CORE VALUES                                        -->
-<!-- ===================================================== -->
-<section class="ab" aria-labelledby="values-title">
-    <div class="container">
-        <div class="ab-head">
-            <span class="ab-badge">Our Core Values</span>
-            <h2 id="values-title">What We <span>Stand For</span></h2>
-        </div>
-        <ul class="ab-values">
-            <li class="ab-value">
-                <i class="fa-solid fa-user-tie"></i>
-                <h3>Professionalism</h3>
-                <p>Well-presented, courteous teams who respect every site they work on.</p>
-            </li>
-            <li class="ab-value">
-                <i class="fa-solid fa-clock"></i>
-                <h3>Reliability</h3>
-                <p>Arriving as agreed and completing the work as specified.</p>
-            </li>
-            <li class="ab-value">
-                <i class="fa-solid fa-face-smile"></i>
-                <h3>Customer Satisfaction</h3>
-                <p>Measuring success by the client's experience of our service.</p>
-            </li>
-            <li class="ab-value">
-                <i class="fa-solid fa-clipboard-check"></i>
-                <h3>Accountability</h3>
-                <p>Clear ownership, honest reporting and prompt follow-up.</p>
-            </li>
-            <li class="ab-value">
-                <i class="fa-solid fa-helmet-safety"></i>
-                <h3>Safety</h3>
-                <p>Responsible working practices for staff, clients and occupants.</p>
-            </li>
-            <li class="ab-value">
-                <i class="fa-solid fa-people-group"></i>
-                <h3>Teamwork</h3>
-                <p>Coordinated crews working towards one shared standard.</p>
-            </li>
-            <li class="ab-value">
-                <i class="fa-solid fa-arrows-rotate"></i>
-                <h3>Continuous Improvement</h3>
-                <p>Learning from feedback to refine how we work.</p>
-            </li>
-        </ul>
-    </div>
-</section>
-
-<!-- ===================================================== -->
-<!-- 4. WHAT WE DO (each card links to its service page)   -->
-<!-- ===================================================== -->
-<section class="ab ab-dark" aria-labelledby="what-title">
-    <div class="container">
-        <div class="ab-head">
-            <span class="ab-badge">What We Do</span>
-            <h2 id="what-title">Our <span>Services</span></h2>
-        </div>
-        <!-- Update the href of each card to the real service page -->
-        <div class="ab-services">
-            <a class="ab-service" href="residential-cleaning.html">
-                <i class="fa-solid fa-broom"></i>
-                <h3>Cleaning Services</h3>
-                <p>Residential, commercial and deep cleaning for apartments, villas, offices and buildings.</p>
-                <span class="ab-service-more">View service <i class="fa-solid fa-arrow-right"
-                        style="display:inline;font-size:12px;margin:0 0 0 4px"></i></span>
-            </a>
-            <a class="ab-service" href="home-cleaning.html">
-                <i class="fa-solid fa-file-signature"></i>
-                <h3>AMC &amp; Annual Contracts</h3>
-                <p>Scheduled cleaning and maintenance under one annual agreement, with fixed scope and
-                    predictable cost.</p>
-                <span class="ab-service-more">View service <i class="fa-solid fa-arrow-right"
-                        style="display:inline;font-size:12px;margin:0 0 0 4px"></i></span>
-            </a>
-            <a class="ab-service" href="technical-services.html">
-                <i class="fa-solid fa-screwdriver-wrench"></i>
-                <h3>Technical Maintenance</h3>
-                <p>Maintenance support for homes, offices and buildings.</p>
-                <span class="ab-service-more">View service <i class="fa-solid fa-arrow-right"
-                        style="display:inline;font-size:12px;margin:0 0 0 4px"></i></span>
-            </a>
-            <a class="ab-service" href="hospitality-services.html">
-                <i class="fa-solid fa-bell-concierge"></i>
-                <h3>Hospitality &amp; Kitchen Stewarding</h3>
-                <p>Stewards and kitchen stewards for hotels, restaurants and caterers.</p>
-                <span class="ab-service-more">View service <i class="fa-solid fa-arrow-right"
-                        style="display:inline;font-size:12px;margin:0 0 0 4px"></i></span>
-            </a>
-            <a class="ab-service" href="manpower-services.html">
-                <i class="fa-solid fa-people-carry-box"></i>
-                <h3>Manpower Supply</h3>
-                <p>Trained cleaning and support staff deployed to your site and supervised by CCT.</p>
-                <span class="ab-service-more">View service <i class="fa-solid fa-arrow-right"
-                        style="display:inline;font-size:12px;margin:0 0 0 4px"></i></span>
-            </a>
-            <a class="ab-service" href="nannies-babysitters.html">
-                <i class="fa-solid fa-children"></i>
-                <h3>Nannies &amp; Babysitters</h3>
-                <p>Caring, reliable childcare support for families, schools and nurseries.</p>
-                <span class="ab-service-more">View service <i class="fa-solid fa-arrow-right"
-                        style="display:inline;font-size:12px;margin:0 0 0 4px"></i></span>
-            </a>
-        </div>
-    </div>
-</section>
-
-<!-- ===================================================== -->
-<!-- 5. INDUSTRIES WE SERVE                                -->
-<!-- ===================================================== -->
-<section class="ab" aria-labelledby="industries-title">
-    <div class="container">
-        <div class="ab-head">
-            <span class="ab-badge">Industries We Serve</span>
-            <h2 id="industries-title">Who We <span>Work With</span></h2>
-        </div>
-        <ul class="ab-industries">
-            <li><i class="fa-solid fa-hotel"></i>Hotels and serviced apartments</li>
-            <li><i class="fa-solid fa-utensils"></i>Restaurants and caterers</li>
-            <li><i class="fa-solid fa-building"></i>Offices and commercial buildings</li>
-            <li><i class="fa-solid fa-school"></i>Schools and nurseries</li>
-            <li><i class="fa-solid fa-city"></i>Residential buildings and communities</li>
-            <li><i class="fa-solid fa-house-chimney"></i>Private homes and villas</li>
-        </ul>
-    </div>
-</section>
-
-<!-- ===================================================== -->
-<!-- 6. HOW WE MAINTAIN QUALITY                            -->
-<!-- ===================================================== -->
-<section class="ab" aria-labelledby="quality-title">
-    <div class="container">
-        <div class="row align-items-center g-4 g-lg-5">
-            <div class="col-lg-5">
-                <img class="ab-img ab-why-img" src="./assets/img/about/tabel-cleaning.jpg"
-                    alt="CCT cleaning team at work in a Dubai apartment" loading="lazy">
-            </div>
-            <div class="col-lg-7">
-                <span class="ab-badge">Quality</span>
-                <h2 id="quality-title">How We <span>Maintain Quality</span></h2>
-                <p>Consistent results come from consistent habits. Every CCT assignment follows the same working
-                    practices.</p>
-                <ol class="ab-steps list-unstyled p-0 m-0">
-                    <li>Orientation and role-specific training before deployment</li>
-                    <li>Uniformed, well-presented teams</li>
-                    <li>Task checklists matched to the agreed scope</li>
-                    <li>Daily attendance monitoring and coordination</li>
-                    <li>Site-specific safety briefings, including PPE and wet-floor signage</li>
-                    <li>Service inspections, with corrective action where needed</li>
-                </ol>
-            </div>
-        </div>
-    </div>
-</section>
-
-<!-- ===================================================== -->
-<!-- 7. WHY CHOOSE CCT                                     -->
-<!-- ===================================================== -->
-<section class="ab" aria-labelledby="why-title">
-    <div class="container">
-        <div class="row g-4 g-lg-5">
-            <div class="col-lg-5">
-
-                <img class="ab-img ab-why-img" src="./assets/img/about/dish-cleaning.jpg"
-                    alt="CCT kitchen steward working in a hotel kitchen in Dubai" loading="lazy">
-            </div>
-            <div class="col-lg-7">
-                <span class="ab-badge">Why Choose CCT</span>
-                <h2 id="why-title">Why <span>Choose Us?</span></h2>
-                <ul class="ab-why">
-                    <li><i class="fa-solid fa-certificate"></i>
-                        <div><strong>Licensed &amp; registered</strong><span>Dubai trade licence, Dubai Chamber
-                                membership and UAE VAT registration.</span></div>
-                    </li>
-                    <li><i class="fa-solid fa-layer-group"></i>
-                        <div><strong>One provider, many services</strong><span>Cleaning, maintenance, hospitality
-                                and manpower through one relationship.</span></div>
-                    </li>
-                    <li><i class="fa-solid fa-arrow-up-right-dots"></i>
-                        <div><strong>Scale when you need it</strong><span>A workforce of 100+ staff for single
-                                sites and multi-site contracts.</span></div>
-                    </li>
-                    <li><i class="fa-solid fa-user-gear"></i>
-                        <div><strong>Experienced management</strong><span>More than eight years of hands-on
-                                industry experience.</span></div>
-                    </li>
-                    <li><i class="fa-solid fa-van-shuttle"></i>
-                        <div><strong>Mobile &amp; equipped</strong><span>Van-based teams with professional
-                                equipment across Dubai and Abu Dhabi.</span></div>
-                    </li>
-                    <li><i class="fa-solid fa-sliders"></i>
-                        <div><strong>Tailored scope &amp; pricing</strong><span>Proposals built on your actual
-                                requirement, not a fixed package.</span></div>
-                    </li>
-                    <li><i class="fa-solid fa-headset"></i>
-                        <div><strong>Accountability</strong><span>A responsive contact and clear ownership when
-                                issues arise.</span></div>
-                    </li>
-                </ul>
-            </div>
-        </div>
-    </div>
-</section>
-
-<!-- ===================================================== -->
-<!-- OUR TEAM -->
-<!-- ===================================================== -->
-<section class="ab" aria-labelledby="team-title">
-    <div class="container">
-        <div class="row align-items-center g-4 g-xl-5">
-            <div class="col-lg-4 ab-team-text">
-                <span class="ab-badge">Our Team</span>
-                <h2 id="team-title">Meet Our <span>Professional</span> Team</h2>
-                <p>Our team consists of skilled and experienced professionals who are dedicated to providing the
-                    highest standard of cleaning and maintenance services.</p>
-                <a href="team.html" class="btn btn-quote">Meet Our Team <i class="fa-solid fa-arrow-right ms-1"></i></a>
-            </div>
-            <div class="col-lg-8">
-                <div class="row row-cols-2 row-cols-md-4 g-3">
-                    <div class="col">
-                        <div class="ab-team-card">
-                            <img src="https://randomuser.me/api/portraits/men/32.jpg"
-                                alt="Ahmed Khan, Operations Manager" loading="lazy">
-                            <div class="ab-team-info">
-                                <h3>Ahmed Khan</h3>
-                                <span>Operations Manager</span>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col">
-                        <div class="ab-team-card">
-                            <img src="https://randomuser.me/api/portraits/women/44.jpg"
-                                alt="Sara Ahmed, Cleaning Specialist" loading="lazy">
-                            <div class="ab-team-info">
-                                <h3>Sara Ahmed</h3>
-                                <span>Cleaning Specialist</span>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col">
-                        <div class="ab-team-card">
-                            <img src="https://randomuser.me/api/portraits/men/75.jpg" alt="Omar Ali, Maintenance Expert"
-                                loading="lazy">
-                            <div class="ab-team-info">
-                                <h3>Omar Ali</h3>
-                                <span>Maintenance Expert</span>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col">
-                        <div class="ab-team-card">
-                            <img src="https://randomuser.me/api/portraits/women/65.jpg"
-                                alt="Aisha Rahman, Customer Support" loading="lazy">
-                            <div class="ab-team-info">
-                                <h3>Aisha Rahman</h3>
-                                <span>Customer Support</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-</section>
-
-<!-- ===================================================== -->
-<!-- 8. PLATFORM PARTNERS                                  -->
-<!-- ===================================================== -->
-<section class="ab ab-partners-section" aria-labelledby="partners-title">
-    <div class="container">
-        <div class="ab-head mb-4">
-            <span class="ab-badge">Trusted by Clients and Platform Partners</span>
-            <p class="mb-0">Alongside our direct corporate and residential clients, CCT works with leading UAE
-                home-service platforms.</p>
-        </div>
-        <!-- Swap the text for partner logos when you have them -->
-        <ul class="ab-partners" id="partners-title">
-            <li>Urban Company</li>
-            <li>JustLife</li>
-            <li>ServiceMarket</li>
-        </ul>
-    </div>
-</section>
-
-<!-- ===================================================== -->
-<!-- 9. MESSAGE FROM THE MANAGING DIRECTOR                 -->
-<!-- ===================================================== -->
-<section class="ab" aria-labelledby="md-title">
-    <div class="container">
-        <div class="ab-head">
-            <span class="ab-badge">Managing Director</span>
-            <h2 id="md-title">A Message from <span>Our Managing Director</span></h2>
-        </div>
-        <div class="ab-md-card">
-            <!-- Paste the MD photo here -->
-            <img class="ab-img ab-md-photo" src="./assets/img/about/managing-director.jpg"
-                alt="Syed Nigah Haider, Managing Director" loading="lazy">
-            <div>
-                <p class="ab-md-quote"><i class="fa-solid fa-quote-left"></i>Clients need a service partner who
-                    arrives as agreed, does the job properly and is easy to work with. That is the standard we
-                    hold every CCT team to, and I would welcome the opportunity to visit your site and discuss how
-                    we can support your operation.</p>
-                <span class="ab-md-name"><strong>Syed Nigah Haider</strong>, Managing Director</span>
-            </div>
-        </div>
-    </div>
-</section>
-
-<!-- ===================================================== -->
-<!-- 10. LICENSED & REGISTERED                             -->
-<!-- ===================================================== -->
-<section class="ab ab-licence-section" aria-label="Licence details">
-    <div class="container">
-        <div class="ab-licence">
-            <h3><i class="fa-solid fa-shield-halved"></i>Licensed &amp; Registered</h3>
-            <p>Trade Licence No. 1190461</p>
-            <p>TRN 104567163100003</p>
-        </div>
-    </div>
-</section>
-
-<!-- ===================================================== -->
-<!-- 11. IMAGE GALLERY (the 4 images from the content doc) -->
-<!-- ===================================================== -->
-<section class="ab" aria-labelledby="gallery-title">
-    <div class="container">
-        <div class="ab-head">
-            <span class="ab-badge">Our Work</span>
-            <h2 id="gallery-title">CCT <span>in Action</span></h2>
-        </div>
-        <div class="ab-gallery">
-            <figure>
-                <img src="./assets/img/about/group-cleaning.jpg" alt="CCT cleaning team in green uniforms in Dubai"
-                    loading="lazy">
-                <figcaption>Cleaning teams</figcaption>
-            </figure>
-            <figure>
-                <img src="./assets/img/about/dish-cleaning.jpg"
-                    alt="CCT kitchen steward working in a hotel kitchen in Dubai" loading="lazy">
-                <figcaption>Kitchen stewarding</figcaption>
-            </figure>
-            <figure>
-                <img src="./assets/img/about/inner-cleaning.jpg"
-                    alt="CCT cleaner carrying out deep cleaning in a Dubai apartment" loading="lazy">
-                <figcaption>Deep cleaning</figcaption>
-            </figure>
-            <figure>
-                <img src="./assets/img/about/van.jpg" alt="CCT service van and team in Abu Dhabi" loading="lazy">
-                <figcaption>Service vans</figcaption>
-            </figure>
-        </div>
-    </div>
-</section>
-
-<!-- ===================================================== -->
-<!-- TESTIMONIALS -->
-<!-- ===================================================== -->
-<section class="ab" aria-labelledby="testi-title">
-    <div class="container">
-        <div class="row align-items-center g-4">
-            <div class="col-lg-3">
-                <span class="ab-badge">Testimonials</span>
-                <h2 id="testi-title">What Our <span>Clients</span> Say</h2>
-                <p class="fw-semibold">Trusted by thousands of happy clients.</p>
-            </div>
-            <div class="col-lg-7">
-                <div id="abTestiCarousel" class="carousel slide carousel-fade" data-bs-ride="carousel"
-                    data-bs-interval="5000" data-bs-pause="false">
-                    <div class="carousel-inner">
-                        <div class="carousel-item active">
-                            <div class="ab-testi-card">
-                                <img class="ab-testi-avatar" src="https://randomuser.me/api/portraits/men/46.jpg"
-                                    alt="David Wilson" loading="lazy">
-                                <div>
-                                    <p class="ab-testi-quote"><i class="fa-solid fa-quote-left"></i>Cool Cleaning
-                                        Services delivers excellent service! Our office has never been cleaner. Highly
-                                        recommended!</p>
-                                    <div class="ab-testi-meta">
-                                        <span class="ab-testi-stars" aria-label="5 out of 5 stars"><i
-                                                class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
-                                                class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
-                                                class="fa-solid fa-star"></i></span>
-                                        <span class="ab-testi-author"><strong>David Wilson</strong> – Business
-                                            Owner</span>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="carousel-item">
-                            <div class="ab-testi-card">
-                                <img class="ab-testi-avatar" src="https://randomuser.me/api/portraits/women/68.jpg"
-                                    alt="Sarah Mitchell" loading="lazy">
-                                <div>
-                                    <p class="ab-testi-quote"><i class="fa-solid fa-quote-left"></i>The team was on
-                                        time, friendly and very professional. My home looks spotless and smells fresh.
-                                    </p>
-                                    <div class="ab-testi-meta">
-                                        <span class="ab-testi-stars" aria-label="5 out of 5 stars"><i
-                                                class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
-                                                class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
-                                                class="fa-solid fa-star"></i></span>
-                                        <span class="ab-testi-author"><strong>Sarah Mitchell</strong> – Homeowner</span>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="carousel-item">
-                            <div class="ab-testi-card">
-                                <img class="ab-testi-avatar" src="https://randomuser.me/api/portraits/men/52.jpg"
-                                    alt="James Carter" loading="lazy">
-                                <div>
-                                    <p class="ab-testi-quote"><i class="fa-solid fa-quote-left"></i>Fast, reliable and
-                                        affordable. They handle our cleaning and maintenance, and we never have to
-                                        worry.</p>
-                                    <div class="ab-testi-meta">
-                                        <span class="ab-testi-stars" aria-label="5 out of 5 stars"><i
-                                                class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
-                                                class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
-                                                class="fa-solid fa-star"></i></span>
-                                        <span class="ab-testi-author"><strong>James Carter</strong> – Property
-                                            Manager</span>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="carousel-item">
-                            <div class="ab-testi-card">
-                                <img class="ab-testi-avatar" src="https://randomuser.me/api/portraits/women/33.jpg"
-                                    alt="Emily Johnson" loading="lazy">
-                                <div>
-                                    <p class="ab-testi-quote"><i class="fa-solid fa-quote-left"></i>They deep cleaned
-                                        our carpets and sofas and the result was amazing. I will definitely book again.
-                                    </p>
-                                    <div class="ab-testi-meta">
-                                        <span class="ab-testi-stars" aria-label="5 out of 5 stars"><i
-                                                class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
-                                                class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
-                                                class="fa-solid fa-star"></i></span>
-                                        <span class="ab-testi-author"><strong>Emily Johnson</strong> – Customer</span>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            <div class="col-lg-2">
-                <div class="ab-testi-arrows">
-                    <button class="ab-testi-arrow" type="button" data-bs-target="#abTestiCarousel" data-bs-slide="prev"
-                        aria-label="Previous testimonial"><i class="fa-solid fa-arrow-left"></i></button>
-                    <button class="ab-testi-arrow" type="button" data-bs-target="#abTestiCarousel" data-bs-slide="next"
-                        aria-label="Next testimonial"><i class="fa-solid fa-arrow-right"></i></button>
-                </div>
-            </div>
-        </div>
-    </div>
-</section>
-
-<!-- ===================================================== -->
-<!-- 12. LET'S WORK TOGETHER                               -->
-<!-- ===================================================== -->
-<section class="ab" aria-labelledby="cta-title">
-    <div class="container">
-        <div class="ab-cta-box">
-            <div class="row align-items-center g-4">
+    <!-- ===================================================== -->
+    <!-- 2. WHO WE ARE + VISION + MISSION                      -->
+    <!-- ===================================================== -->
+    <section class="ab" aria-labelledby="who-title">
+        <div class="container">
+            <div class="row align-items-center g-4 g-lg-5">
                 <div class="col-lg-6">
-                    <h2 id="cta-title">Let's Work <span>Together</span></h2>
-                    <p>Tell us about your site and requirements, and we will scope the work and send you a
-                        tailored proposal.</p>
-                    <div class="ab-cta-actions">
-                        <a href="contact.html" class="btn btn-quote">Request a Quote <i
-                                class="fa-solid fa-arrow-right ms-1"></i></a>
-                        <!-- Developer: confirm this wa.me link works for the toll-free number 800 6442 -->
-                        <a href="https://wa.me/8006442" class="btn-ab-whatsapp" target="_blank" rel="noopener"><i
-                                class="fa-brands fa-whatsapp"></i> WhatsApp Us</a>
+                    <div class="ab-photos">
+
+                        <img class="ab-img main" src="./assets/img/about/group-cleaning.jpg"
+                            alt="CCT cleaning team in green uniforms in Dubai" loading="lazy">
+                        <img class="ab-img small" src="./assets/img/about/inner-cleaning.jpg"
+                            alt="CCT cleaner carrying out deep cleaning in a Dubai apartment" loading="lazy">
                     </div>
                 </div>
                 <div class="col-lg-6">
-                    <ul class="ab-contact">
-                        <li><i class="fa-solid fa-phone-volume"></i>
-                            <span>Toll-Free / WhatsApp: <a href="tel:8006442">800 6442</a></span>
+                    <span class="ab-badge">Who We Are</span>
+                    <h2 id="who-title">Cool People. Cool Services. <span>Cool Results.</span></h2>
+                    <p>Cool Cool Technical Services Co. L.L.C. (CCT) is a licensed Dubai company providing cleaning,
+                        technical maintenance, hospitality support and manpower solutions to homes, businesses and
+                        hospitality operators across Dubai and Abu Dhabi.</p>
+                    <p>For more than eight years, our teams have worked in homes, hotels, offices and residential
+                        communities across the UAE. Today, more than 100 trained staff and a mobile van fleet allow us
+                        to support everything from a single deep clean to annual maintenance contracts and dedicated
+                        stewarding teams, all through one accountable partner and one point of contact.</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ===================================================== -->
+    <!-- OUR STORY -->
+    <!-- ===================================================== -->
+    <section class="ab" aria-labelledby="story-title">
+        <div class="container">
+            <div class="row align-items-center g-4 g-xl-5">
+                <div class="col-lg-5">
+                    <img class="ab-img ab-story-img" src="./assets/img/about/our-story-img.png"
+                        alt="Clean modern office with a cleaning trolley" loading="lazy">
+                </div>
+                <div class="col-lg-4">
+                    <span class="ab-badge">Our Story</span>
+                    <h2 id="story-title">About Cool Cleaning <span>Services</span></h2>
+                    <p>Cool Cleaning Services was founded with a simple mission: to create cleaner, healthier, and more
+                        productive spaces for our clients. With years of experience in the cleaning and maintenance
+                        industry, we have built a reputation for reliability, professionalism, and exceptional service.
+                    </p>
+                    <p>We take pride in our work and always go the extra mile to ensure complete customer satisfaction.
+                    </p>
+                    <ul class="ab-story-list">
+                        <li><i class="fa-solid fa-check"></i> Professional &amp; Trained Staff</li>
+                        <li><i class="fa-solid fa-check"></i> Eco-Friendly Cleaning Solutions</li>
+                        <li><i class="fa-solid fa-check"></i> Affordable &amp; Flexible Services</li>
+                    </ul>
+                </div>
+                <div class="col-lg-3">
+                    <div class="ab-story-card">
+                        <div class="ab-story-item">
+                            <i class="fa-solid fa-bullseye"></i>
+                            <h3>Our Mission</h3>
+                            <p>To deliver professional, dependable and customer-focused services through trained
+                                personnel, responsible supervision and consistent standards.</p>
+                        </div>
+                        <div class="ab-story-item">
+                            <i class="fa-solid fa-eye"></i>
+                            <h3>Our Vision</h3>
+                            <p>To be a trusted service partner for cleaning, facilities management, hospitality and
+                                manpower solutions across the UAE.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================================================== -->
+    <!-- 3. CORE VALUES                                        -->
+    <!-- ===================================================== -->
+    <section class="ab" aria-labelledby="values-title">
+        <div class="container">
+            <div class="ab-head">
+                <span class="ab-badge">Our Core Values</span>
+                <h2 id="values-title">What We <span>Stand For</span></h2>
+            </div>
+            <ul class="ab-values">
+                <li class="ab-value">
+                    <i class="fa-solid fa-user-tie"></i>
+                    <h3>Professionalism</h3>
+                    <p>Well-presented, courteous teams who respect every site they work on.</p>
+                </li>
+                <li class="ab-value">
+                    <i class="fa-solid fa-clock"></i>
+                    <h3>Reliability</h3>
+                    <p>Arriving as agreed and completing the work as specified.</p>
+                </li>
+                <li class="ab-value">
+                    <i class="fa-solid fa-face-smile"></i>
+                    <h3>Customer Satisfaction</h3>
+                    <p>Measuring success by the client's experience of our service.</p>
+                </li>
+                <li class="ab-value">
+                    <i class="fa-solid fa-clipboard-check"></i>
+                    <h3>Accountability</h3>
+                    <p>Clear ownership, honest reporting and prompt follow-up.</p>
+                </li>
+                <li class="ab-value">
+                    <i class="fa-solid fa-helmet-safety"></i>
+                    <h3>Safety</h3>
+                    <p>Responsible working practices for staff, clients and occupants.</p>
+                </li>
+                <li class="ab-value">
+                    <i class="fa-solid fa-people-group"></i>
+                    <h3>Teamwork</h3>
+                    <p>Coordinated crews working towards one shared standard.</p>
+                </li>
+                <li class="ab-value">
+                    <i class="fa-solid fa-arrows-rotate"></i>
+                    <h3>Continuous Improvement</h3>
+                    <p>Learning from feedback to refine how we work.</p>
+                </li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- ===================================================== -->
+    <!-- 4. WHAT WE DO (each card links to its service page)   -->
+    <!-- ===================================================== -->
+    <section class="ab ab-dark" aria-labelledby="what-title">
+        <div class="container">
+            <div class="ab-head">
+                <span class="ab-badge">What We Do</span>
+                <h2 id="what-title">Our <span>Services</span></h2>
+            </div>
+            <!-- Update the href of each card to the real service page -->
+            <div class="ab-services">
+                <a class="ab-service" href="residential-cleaning.html">
+                    <i class="fa-solid fa-broom"></i>
+                    <h3>Cleaning Services</h3>
+                    <p>Residential, commercial and deep cleaning for apartments, villas, offices and buildings.</p>
+                    <span class="ab-service-more">View service <i class="fa-solid fa-arrow-right"
+                            style="display:inline;font-size:12px;margin:0 0 0 4px"></i></span>
+                </a>
+                <a class="ab-service" href="home-cleaning.html">
+                    <i class="fa-solid fa-file-signature"></i>
+                    <h3>AMC &amp; Annual Contracts</h3>
+                    <p>Scheduled cleaning and maintenance under one annual agreement, with fixed scope and
+                        predictable cost.</p>
+                    <span class="ab-service-more">View service <i class="fa-solid fa-arrow-right"
+                            style="display:inline;font-size:12px;margin:0 0 0 4px"></i></span>
+                </a>
+                <a class="ab-service" href="technical-services.html">
+                    <i class="fa-solid fa-screwdriver-wrench"></i>
+                    <h3>Technical Maintenance</h3>
+                    <p>Maintenance support for homes, offices and buildings.</p>
+                    <span class="ab-service-more">View service <i class="fa-solid fa-arrow-right"
+                            style="display:inline;font-size:12px;margin:0 0 0 4px"></i></span>
+                </a>
+                <a class="ab-service" href="hospitality-services.html">
+                    <i class="fa-solid fa-bell-concierge"></i>
+                    <h3>Hospitality &amp; Kitchen Stewarding</h3>
+                    <p>Stewards and kitchen stewards for hotels, restaurants and caterers.</p>
+                    <span class="ab-service-more">View service <i class="fa-solid fa-arrow-right"
+                            style="display:inline;font-size:12px;margin:0 0 0 4px"></i></span>
+                </a>
+                <a class="ab-service" href="manpower-services.html">
+                    <i class="fa-solid fa-people-carry-box"></i>
+                    <h3>Manpower Supply</h3>
+                    <p>Trained cleaning and support staff deployed to your site and supervised by CCT.</p>
+                    <span class="ab-service-more">View service <i class="fa-solid fa-arrow-right"
+                            style="display:inline;font-size:12px;margin:0 0 0 4px"></i></span>
+                </a>
+                <a class="ab-service" href="nannies-babysitters.html">
+                    <i class="fa-solid fa-children"></i>
+                    <h3>Nannies &amp; Babysitters</h3>
+                    <p>Caring, reliable childcare support for families, schools and nurseries.</p>
+                    <span class="ab-service-more">View service <i class="fa-solid fa-arrow-right"
+                            style="display:inline;font-size:12px;margin:0 0 0 4px"></i></span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================================================== -->
+    <!-- 5. INDUSTRIES WE SERVE                                -->
+    <!-- ===================================================== -->
+    <section class="ab" aria-labelledby="industries-title">
+        <div class="container">
+            <div class="ab-head">
+                <span class="ab-badge">Industries We Serve</span>
+                <h2 id="industries-title">Who We <span>Work With</span></h2>
+            </div>
+            <ul class="ab-industries">
+                <li><i class="fa-solid fa-hotel"></i>Hotels and serviced apartments</li>
+                <li><i class="fa-solid fa-utensils"></i>Restaurants and caterers</li>
+                <li><i class="fa-solid fa-building"></i>Offices and commercial buildings</li>
+                <li><i class="fa-solid fa-school"></i>Schools and nurseries</li>
+                <li><i class="fa-solid fa-city"></i>Residential buildings and communities</li>
+                <li><i class="fa-solid fa-house-chimney"></i>Private homes and villas</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- ===================================================== -->
+    <!-- 6. HOW WE MAINTAIN QUALITY                            -->
+    <!-- ===================================================== -->
+    <section class="ab" aria-labelledby="quality-title">
+        <div class="container">
+            <div class="row align-items-center g-4 g-lg-5">
+                <div class="col-lg-5">
+                    <img class="ab-img ab-why-img" src="./assets/img/about/tabel-cleaning.jpg"
+                        alt="CCT cleaning team at work in a Dubai apartment" loading="lazy">
+                </div>
+                <div class="col-lg-7">
+                    <span class="ab-badge">Quality</span>
+                    <h2 id="quality-title">How We <span>Maintain Quality</span></h2>
+                    <p>Consistent results come from consistent habits. Every CCT assignment follows the same working
+                        practices.</p>
+                    <ol class="ab-steps list-unstyled p-0 m-0">
+                        <li>Orientation and role-specific training before deployment</li>
+                        <li>Uniformed, well-presented teams</li>
+                        <li>Task checklists matched to the agreed scope</li>
+                        <li>Daily attendance monitoring and coordination</li>
+                        <li>Site-specific safety briefings, including PPE and wet-floor signage</li>
+                        <li>Service inspections, with corrective action where needed</li>
+                    </ol>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================================================== -->
+    <!-- 7. WHY CHOOSE CCT                                     -->
+    <!-- ===================================================== -->
+    <section class="ab" aria-labelledby="why-title">
+        <div class="container">
+            <div class="row g-4 g-lg-5">
+                <div class="col-lg-5">
+
+                    <img class="ab-img ab-why-img" src="./assets/img/about/dish-cleaning.jpg"
+                        alt="CCT kitchen steward working in a hotel kitchen in Dubai" loading="lazy">
+                </div>
+                <div class="col-lg-7">
+                    <span class="ab-badge">Why Choose CCT</span>
+                    <h2 id="why-title">Why <span>Choose Us?</span></h2>
+                    <ul class="ab-why">
+                        <li><i class="fa-solid fa-certificate"></i>
+                            <div><strong>Licensed &amp; registered</strong><span>Dubai trade licence, Dubai Chamber
+                                    membership and UAE VAT registration.</span></div>
                         </li>
-                        <li><i class="fa-solid fa-envelope"></i>
-                            <span>Email: <a
-                                    href="mailto:info@cooltechnicalservices.ae">info@cooltechnicalservices.ae</a></span>
+                        <li><i class="fa-solid fa-layer-group"></i>
+                            <div><strong>One provider, many services</strong><span>Cleaning, maintenance, hospitality
+                                    and manpower through one relationship.</span></div>
                         </li>
-                        <li><i class="fa-solid fa-location-dot"></i>
-                            <span>Office 21, Entrance 1, Mezzanine Floor, Abdul Bahar Building, Near Abu Baker
-                                Metro Station, Dubai, UAE</span>
+                        <li><i class="fa-solid fa-arrow-up-right-dots"></i>
+                            <div><strong>Scale when you need it</strong><span>A workforce of 100+ staff for single
+                                    sites and multi-site contracts.</span></div>
+                        </li>
+                        <li><i class="fa-solid fa-user-gear"></i>
+                            <div><strong>Experienced management</strong><span>More than eight years of hands-on
+                                    industry experience.</span></div>
+                        </li>
+                        <li><i class="fa-solid fa-van-shuttle"></i>
+                            <div><strong>Mobile &amp; equipped</strong><span>Van-based teams with professional
+                                    equipment across Dubai and Abu Dhabi.</span></div>
+                        </li>
+                        <li><i class="fa-solid fa-sliders"></i>
+                            <div><strong>Tailored scope &amp; pricing</strong><span>Proposals built on your actual
+                                    requirement, not a fixed package.</span></div>
+                        </li>
+                        <li><i class="fa-solid fa-headset"></i>
+                            <div><strong>Accountability</strong><span>A responsive contact and clear ownership when
+                                    issues arise.</span></div>
                         </li>
                     </ul>
                 </div>
             </div>
         </div>
-    </div>
-</section>
+    </section>
 
-<!-- No script tag needed for these sections -->
+    <!-- ===================================================== -->
+    <!-- OUR TEAM -->
+    <!-- ===================================================== -->
+    <section class="ab" aria-labelledby="team-title">
+        <div class="container">
+            <div class="row align-items-center g-4 g-xl-5">
+                <div class="col-lg-4 ab-team-text">
+                    <span class="ab-badge">Our Team</span>
+                    <h2 id="team-title">Meet Our <span>Professional</span> Team</h2>
+                    <p>Our team consists of skilled and experienced professionals who are dedicated to providing the
+                        highest standard of cleaning and maintenance services.</p>
+                    <a href="team.html" class="btn btn-quote">Meet Our Team <i
+                            class="fa-solid fa-arrow-right ms-1"></i></a>
+                </div>
+                <div class="col-lg-8">
+                    <div class="row row-cols-2 row-cols-md-4 g-3">
+                        <div class="col">
+                            <div class="ab-team-card">
+                                <img src="https://randomuser.me/api/portraits/men/32.jpg"
+                                    alt="Ahmed Khan, Operations Manager" loading="lazy">
+                                <div class="ab-team-info">
+                                    <h3>Ahmed Khan</h3>
+                                    <span>Operations Manager</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col">
+                            <div class="ab-team-card">
+                                <img src="https://randomuser.me/api/portraits/women/44.jpg"
+                                    alt="Sara Ahmed, Cleaning Specialist" loading="lazy">
+                                <div class="ab-team-info">
+                                    <h3>Sara Ahmed</h3>
+                                    <span>Cleaning Specialist</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col">
+                            <div class="ab-team-card">
+                                <img src="https://randomuser.me/api/portraits/men/75.jpg"
+                                    alt="Omar Ali, Maintenance Expert" loading="lazy">
+                                <div class="ab-team-info">
+                                    <h3>Omar Ali</h3>
+                                    <span>Maintenance Expert</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col">
+                            <div class="ab-team-card">
+                                <img src="https://randomuser.me/api/portraits/women/65.jpg"
+                                    alt="Aisha Rahman, Customer Support" loading="lazy">
+                                <div class="ab-team-info">
+                                    <h3>Aisha Rahman</h3>
+                                    <span>Customer Support</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================================================== -->
+    <!-- 8. PLATFORM PARTNERS                                  -->
+    <!-- ===================================================== -->
+    <section class="ab ab-partners-section" aria-labelledby="partners-title">
+        <div class="container">
+            <div class="ab-head mb-4">
+                <span class="ab-badge">Trusted by Clients and Platform Partners</span>
+                <p class="mb-0">Alongside our direct corporate and residential clients, CCT works with leading UAE
+                    home-service platforms.</p>
+            </div>
+            <!-- Swap the text for partner logos when you have them -->
+            <ul class="ab-partners" id="partners-title">
+                <li>Urban Company</li>
+                <li>JustLife</li>
+                <li>ServiceMarket</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- ===================================================== -->
+    <!-- 9. MESSAGE FROM THE MANAGING DIRECTOR                 -->
+    <!-- ===================================================== -->
+    <section class="ab" aria-labelledby="md-title">
+        <div class="container">
+            <div class="ab-head">
+                <span class="ab-badge">Managing Director</span>
+                <h2 id="md-title">A Message from <span>Our Managing Director</span></h2>
+            </div>
+            <div class="ab-md-card">
+                <!-- Paste the MD photo here -->
+                <img class="ab-img ab-md-photo" src="./assets/img/about/managing-director.jpg"
+                    alt="Syed Nigah Haider, Managing Director" loading="lazy">
+                <div>
+                    <p class="ab-md-quote"><i class="fa-solid fa-quote-left"></i>Clients need a service partner who
+                        arrives as agreed, does the job properly and is easy to work with. That is the standard we
+                        hold every CCT team to, and I would welcome the opportunity to visit your site and discuss how
+                        we can support your operation.</p>
+                    <span class="ab-md-name"><strong>Syed Nigah Haider</strong>, Managing Director</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================================================== -->
+    <!-- 10. LICENSED & REGISTERED                             -->
+    <!-- ===================================================== -->
+    <section class="ab ab-licence-section" aria-label="Licence details">
+        <div class="container">
+            <div class="ab-licence">
+                <h3><i class="fa-solid fa-shield-halved"></i>Licensed &amp; Registered</h3>
+                <p>Trade Licence No. 1190461</p>
+                <p>TRN 104567163100003</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================================================== -->
+    <!-- 11. IMAGE GALLERY (the 4 images from the content doc) -->
+    <!-- ===================================================== -->
+    <section class="ab" aria-labelledby="gallery-title">
+        <div class="container">
+            <div class="ab-head">
+                <span class="ab-badge">Our Work</span>
+                <h2 id="gallery-title">CCT <span>in Action</span></h2>
+            </div>
+            <div class="ab-gallery">
+                <figure>
+                    <img src="./assets/img/about/group-cleaning.jpg" alt="CCT cleaning team in green uniforms in Dubai"
+                        loading="lazy">
+                    <figcaption>Cleaning teams</figcaption>
+                </figure>
+                <figure>
+                    <img src="./assets/img/about/dish-cleaning.jpg"
+                        alt="CCT kitchen steward working in a hotel kitchen in Dubai" loading="lazy">
+                    <figcaption>Kitchen stewarding</figcaption>
+                </figure>
+                <figure>
+                    <img src="./assets/img/about/inner-cleaning.jpg"
+                        alt="CCT cleaner carrying out deep cleaning in a Dubai apartment" loading="lazy">
+                    <figcaption>Deep cleaning</figcaption>
+                </figure>
+                <figure>
+                    <img src="./assets/img/about/van.jpg" alt="CCT service van and team in Abu Dhabi" loading="lazy">
+                    <figcaption>Service vans</figcaption>
+                </figure>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================================================== -->
+    <!-- TESTIMONIALS -->
+    <!-- ===================================================== -->
+    <section class="ab" aria-labelledby="testi-title">
+        <div class="container">
+            <div class="row align-items-center g-4">
+                <div class="col-lg-3">
+                    <span class="ab-badge">Testimonials</span>
+                    <h2 id="testi-title">What Our <span>Clients</span> Say</h2>
+                    <p class="fw-semibold">Trusted by thousands of happy clients.</p>
+                </div>
+                <div class="col-lg-7">
+                    <div id="abTestiCarousel" class="carousel slide carousel-fade" data-bs-ride="carousel"
+                        data-bs-interval="5000" data-bs-pause="false">
+                        <div class="carousel-inner">
+                            <div class="carousel-item active">
+                                <div class="ab-testi-card">
+                                    <img class="ab-testi-avatar" src="https://randomuser.me/api/portraits/men/46.jpg"
+                                        alt="David Wilson" loading="lazy">
+                                    <div>
+                                        <p class="ab-testi-quote"><i class="fa-solid fa-quote-left"></i>Cool Cleaning
+                                            Services delivers excellent service! Our office has never been cleaner.
+                                            Highly
+                                            recommended!</p>
+                                        <div class="ab-testi-meta">
+                                            <span class="ab-testi-stars" aria-label="5 out of 5 stars"><i
+                                                    class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                                    class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                                    class="fa-solid fa-star"></i></span>
+                                            <span class="ab-testi-author"><strong>David Wilson</strong> – Business
+                                                Owner</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="carousel-item">
+                                <div class="ab-testi-card">
+                                    <img class="ab-testi-avatar" src="https://randomuser.me/api/portraits/women/68.jpg"
+                                        alt="Sarah Mitchell" loading="lazy">
+                                    <div>
+                                        <p class="ab-testi-quote"><i class="fa-solid fa-quote-left"></i>The team was on
+                                            time, friendly and very professional. My home looks spotless and smells
+                                            fresh.
+                                        </p>
+                                        <div class="ab-testi-meta">
+                                            <span class="ab-testi-stars" aria-label="5 out of 5 stars"><i
+                                                    class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                                    class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                                    class="fa-solid fa-star"></i></span>
+                                            <span class="ab-testi-author"><strong>Sarah Mitchell</strong> –
+                                                Homeowner</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="carousel-item">
+                                <div class="ab-testi-card">
+                                    <img class="ab-testi-avatar" src="https://randomuser.me/api/portraits/men/52.jpg"
+                                        alt="James Carter" loading="lazy">
+                                    <div>
+                                        <p class="ab-testi-quote"><i class="fa-solid fa-quote-left"></i>Fast, reliable
+                                            and
+                                            affordable. They handle our cleaning and maintenance, and we never have to
+                                            worry.</p>
+                                        <div class="ab-testi-meta">
+                                            <span class="ab-testi-stars" aria-label="5 out of 5 stars"><i
+                                                    class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                                    class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                                    class="fa-solid fa-star"></i></span>
+                                            <span class="ab-testi-author"><strong>James Carter</strong> – Property
+                                                Manager</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="carousel-item">
+                                <div class="ab-testi-card">
+                                    <img class="ab-testi-avatar" src="https://randomuser.me/api/portraits/women/33.jpg"
+                                        alt="Emily Johnson" loading="lazy">
+                                    <div>
+                                        <p class="ab-testi-quote"><i class="fa-solid fa-quote-left"></i>They deep
+                                            cleaned
+                                            our carpets and sofas and the result was amazing. I will definitely book
+                                            again.
+                                        </p>
+                                        <div class="ab-testi-meta">
+                                            <span class="ab-testi-stars" aria-label="5 out of 5 stars"><i
+                                                    class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                                    class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                                    class="fa-solid fa-star"></i></span>
+                                            <span class="ab-testi-author"><strong>Emily Johnson</strong> –
+                                                Customer</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-2">
+                    <div class="ab-testi-arrows">
+                        <button class="ab-testi-arrow" type="button" data-bs-target="#abTestiCarousel"
+                            data-bs-slide="prev" aria-label="Previous testimonial"><i
+                                class="fa-solid fa-arrow-left"></i></button>
+                        <button class="ab-testi-arrow" type="button" data-bs-target="#abTestiCarousel"
+                            data-bs-slide="next" aria-label="Next testimonial"><i
+                                class="fa-solid fa-arrow-right"></i></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================================================== -->
+    <!-- 12. LET'S WORK TOGETHER                               -->
+    <!-- ===================================================== -->
+    <section class="ab" aria-labelledby="cta-title">
+        <div class="container">
+            <div class="ab-cta-box">
+                <div class="row align-items-center g-4">
+                    <div class="col-lg-6">
+                        <h2 id="cta-title">Let's Work <span>Together</span></h2>
+                        <p>Tell us about your site and requirements, and we will scope the work and send you a
+                            tailored proposal.</p>
+                        <div class="ab-cta-actions">
+                            <a href="contact.html" class="btn btn-quote">Request a Quote <i
+                                    class="fa-solid fa-arrow-right ms-1"></i></a>
+                            <!-- Developer: confirm this wa.me link works for the toll-free number 800 6442 -->
+                            <a href="https://wa.me/8006442" class="btn-ab-whatsapp" target="_blank" rel="noopener"><i
+                                    class="fa-brands fa-whatsapp"></i> WhatsApp Us</a>
+                        </div>
+                    </div>
+                    <div class="col-lg-6">
+                        <ul class="ab-contact">
+                            <li><i class="fa-solid fa-phone-volume"></i>
+                                <span>Toll-Free / WhatsApp: <a href="tel:8006442">800 6442</a></span>
+                            </li>
+                            <li><i class="fa-solid fa-envelope"></i>
+                                <span>Email: <a
+                                        href="mailto:info@cooltechnicalservices.ae">info@cooltechnicalservices.ae</a></span>
+                            </li>
+                            <li><i class="fa-solid fa-location-dot"></i>
+                                <span>Office 21, Entrance 1, Mezzanine Floor, Abdul Bahar Building, Near Abu Baker
+                                    Metro Station, Dubai, UAE</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- No script tag needed for these sections -->
 
 
 
@@ -1737,7 +1747,7 @@
 
                 <div class="col-lg-4 col-md-6">
                     <a href="index.html" class="footer-logo" aria-label="Cool Cleaning Services - Home">
-                        <img src="./assets/logo.jpg" alt="Cool Cleaning Services logo" width="180" height="56">
+                        <img src="./assets/logo.png" alt="Cool Cleaning Services logo" width="180" height="56">
                     </a>
                     <p class="footer-about">Professional cleaning and technical maintenance services for homes, offices
                         and

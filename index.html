@@ -87,7 +87,7 @@
                             <a class="nav-link dropdown-toggle" href="#" id="servicesMenu" role="button"
                                 data-bs-toggle="dropdown" aria-expanded="false">Services</a>
                             <ul class="dropdown-menu" aria-labelledby="servicesMenu">
-                                <li><a class="dropdown-item" href="amc-annual-cleaning-contracts.html">
+                                <li><a class="dropdown-item" href="./AMC.html">
                                         <!-- <i class="fa-solid fa-house"></i> -->
                                         AMC &amp; Annual Cleaning Contracts</a></li>
 
@@ -433,14 +433,14 @@
         .services {
             background-color: var(--color-light);
             color: var(--color-dark);
-            padding: 80px 0;
+            padding: 90px 0;
             border-top: 1px solid rgba(11, 58, 63, .1);
         }
 
         .services-head {
             text-align: center;
             max-width: 760px;
-            margin: 0 auto 44px;
+            margin: 0 auto 50px;
         }
 
         .services-badge {
@@ -477,11 +477,18 @@
             position: relative;
             display: block;
             height: 100%;
-            min-height: 260px;
-            border-radius: 18px;
+            min-height: 380px;
+            border-radius: 24px;
             overflow: hidden;
             background-color: var(--color-muted);
             color: var(--color-dark);
+            box-shadow: 0 10px 30px rgba(6, 34, 43, .12);
+            transition: transform .4s ease, box-shadow .4s ease;
+        }
+
+        .service-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 44px rgba(6, 34, 43, .22);
         }
 
         .service-card img {
@@ -490,30 +497,58 @@
             width: 100%;
             height: 100%;
             object-fit: cover;
-            transition: transform .5s ease;
+            transition: transform .6s ease;
         }
 
         .service-card:hover img {
-            transform: scale(1.06);
+            transform: scale(1.08);
+        }
+
+        /* dark gradient so the image looks richer */
+        .service-card::after {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(180deg, rgba(6, 34, 43, .05) 35%, rgba(6, 34, 43, .65) 100%);
+            pointer-events: none;
+        }
+
+        .service-number {
+            position: absolute;
+            top: 16px;
+            left: 16px;
+            z-index: 2;
+            width: 42px;
+            height: 42px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+            background-color: rgba(255, 255, 255, .9);
+            color: var(--color-dark);
+            font-size: 14px;
+            font-weight: 800;
+            backdrop-filter: blur(4px);
         }
 
         .service-label {
             position: absolute;
-            left: 8px;
-            right: 8px;
-            bottom: 8px;
+            left: 14px;
+            right: 14px;
+            bottom: 14px;
+            z-index: 2;
             display: flex;
             align-items: center;
             justify-content: space-between;
-            gap: 8px;
-            padding: 12px 12px 12px 14px;
-            border-radius: 14px;
+            gap: 10px;
+            padding: 16px 16px 16px 20px;
+            border-radius: 18px;
             background-color: var(--color-light);
-            box-shadow: 0 4px 14px rgba(6, 34, 43, .18);
+            box-shadow: 0 6px 18px rgba(6, 34, 43, .2);
         }
 
         .service-label h3 {
-            font-size: 15px;
+            font-size: 18px;
             font-weight: 800;
             line-height: 1.3;
             color: var(--color-dark);
@@ -521,8 +556,8 @@
         }
 
         .service-arrow {
-            width: 34px;
-            height: 34px;
+            width: 42px;
+            height: 42px;
             flex-shrink: 0;
             display: inline-flex;
             align-items: center;
@@ -530,13 +565,14 @@
             border-radius: 50%;
             background-color: var(--color-primary);
             color: var(--color-dark);
-            font-size: 13px;
-            transition: background-color .3s ease, color .3s ease;
+            font-size: 15px;
+            transition: background-color .3s ease, color .3s ease, transform .3s ease;
         }
 
         .service-card:hover .service-arrow {
             background-color: var(--color-dark);
             color: var(--color-primary);
+            transform: rotate(-45deg);
         }
 
         @media (max-width: 991.98px) {
@@ -545,7 +581,17 @@
             }
 
             .service-card {
-                min-height: 230px;
+                min-height: 340px;
+            }
+        }
+
+        @media (max-width: 575.98px) {
+            .service-card {
+                min-height: 300px;
+            }
+
+            .service-label h3 {
+                font-size: 16px;
             }
         }
     </style>
@@ -560,69 +606,75 @@
                     well-maintained.</p>
             </div>
 
-            <div class="row g-3">
+            <div class="row g-4">
 
-                <div class="col-6 col-md-4 col-xl-2">
-                    <a href="office-cleaning.html" class="service-card" aria-label="Office Cleaning">
-                        <img src="https://picsum.photos/seed/office-cleaning/500/600" alt="Office cleaning service"
-                            loading="lazy">
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <a href="amc-annual-cleaning-contracts.html" class="service-card"
+                        aria-label="AMC and Annual Cleaning Contracts">
+                        <img src="./assets/img/home/amc-annual-cleaning-contracts.webp"
+                            alt="AMC and annual cleaning contracts" loading="lazy">
+                        <span class="service-number">01</span>
                         <div class="service-label">
-                            <h3>Office<br>Cleaning</h3>
+                            <h3>AMC &amp; Annual Cleaning Contracts</h3>
                             <span class="service-arrow"><i class="fa-solid fa-arrow-right"></i></span>
                         </div>
                     </a>
                 </div>
 
-                <div class="col-6 col-md-4 col-xl-2">
-                    <a href="carpet-sofa-cleaning.html" class="service-card" aria-label="Carpet and Mattress Cleaning">
-                        <img src="https://picsum.photos/seed/carpet-cleaning/500/600"
-                            alt="Carpet and mattress cleaning service" loading="lazy">
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <a href="residential-cleaning.html" class="service-card" aria-label="Residential Cleaning">
+                        <img src="./assets/img/home/resdential_cleaning.webp"
+                            alt="Cleaner vacuuming a living room floor" loading="lazy">
+                        <span class="service-number">02</span>
                         <div class="service-label">
-                            <h3>Carpet &amp; Mattress Cleaning</h3>
+                            <h3>Residential Cleaning</h3>
                             <span class="service-arrow"><i class="fa-solid fa-arrow-right"></i></span>
                         </div>
                     </a>
                 </div>
 
-                <div class="col-6 col-md-4 col-xl-2">
-                    <a href="kitchen-cleaning.html" class="service-card" aria-label="Kitchen Cleaning">
-                        <img src="https://picsum.photos/seed/kitchen-cleaning/500/600" alt="Kitchen cleaning service"
-                            loading="lazy">
-                        <div class="service-label">
-                            <h3>Kitchen<br>Cleaning</h3>
-                            <span class="service-arrow"><i class="fa-solid fa-arrow-right"></i></span>
-                        </div>
-                    </a>
-                </div>
-
-                <div class="col-6 col-md-4 col-xl-2">
-                    <a href="move-in-out-cleaning.html" class="service-card" aria-label="Move-In and Move-Out Cleaning">
-                        <img src="https://picsum.photos/seed/move-in-cleaning/500/600"
-                            alt="Move-in and move-out cleaning service" loading="lazy">
-                        <div class="service-label">
-                            <h3>Move-In / Move-Out Cleaning</h3>
-                            <span class="service-arrow"><i class="fa-solid fa-arrow-right"></i></span>
-                        </div>
-                    </a>
-                </div>
-
-                <div class="col-6 col-md-4 col-xl-2">
+                <div class="col-12 col-sm-6 col-lg-4">
                     <a href="commercial-cleaning.html" class="service-card" aria-label="Commercial Cleaning">
-                        <img src="https://picsum.photos/seed/commercial-cleaning/500/600"
-                            alt="Commercial cleaning service" loading="lazy">
+                        <img src="./assets/img/home/commercial-cleaning.webp" alt="Commercial cleaning service"
+                            loading="lazy">
+                        <span class="service-number">03</span>
                         <div class="service-label">
-                            <h3>Commercial<br>Cleaning</h3>
+                            <h3>Commercial Cleaning</h3>
                             <span class="service-arrow"><i class="fa-solid fa-arrow-right"></i></span>
                         </div>
                     </a>
                 </div>
 
-                <div class="col-6 col-md-4 col-xl-2">
-                    <a href="technical-services.html" class="service-card" aria-label="Technical Maintenance">
-                        <img src="https://picsum.photos/seed/technical-maintenance/500/600"
-                            alt="Technical maintenance service" loading="lazy">
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <a href="deep-cleaning.html" class="service-card" aria-label="Deep Cleaning">
+                        <img src="./assets/img/home/deep-cleaning.webp"
+                            alt="Person in yellow gloves deep cleaning a table" loading="lazy">
+                        <span class="service-number">04</span>
                         <div class="service-label">
-                            <h3>Technical Maintenance</h3>
+                            <h3>Deep Cleaning</h3>
+                            <span class="service-arrow"><i class="fa-solid fa-arrow-right"></i></span>
+                        </div>
+                    </a>
+                </div>
+
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <a href="hospitality-services.html" class="service-card" aria-label="Hospitality Services">
+                        <img src="./assets/img/home/hospitality-services.webp"
+                            alt="Housekeeping staff member with equipment in a hotel hallway" loading="lazy">
+                        <span class="service-number">05</span>
+                        <div class="service-label">
+                            <h3>Hospitality Services</h3>
+                            <span class="service-arrow"><i class="fa-solid fa-arrow-right"></i></span>
+                        </div>
+                    </a>
+                </div>
+
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <a href="manpower-services.html" class="service-card" aria-label="Manpower Services">
+                        <img src="./assets/img/home/manpower-services.webp" alt="Manpower services" loading="lazy">
+                        <span class="service-number">06</span>
+                        <div class="service-label">
+                            <h3>Manpower Services</h3>
                             <span class="service-arrow"><i class="fa-solid fa-arrow-right"></i></span>
                         </div>
                     </a>
@@ -631,7 +683,6 @@
             </div>
         </div>
     </section>
-
     <!-- No script tag needed for this section -->
 
 
